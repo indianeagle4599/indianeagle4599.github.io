@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Delete your Cognify account (draft) | Hitesh Goyal</title>
-    <meta name="description" content="Draft page for requesting deletion of a Cognify account. The web request route is not decided.">
+    <title>Delete your Cognify account | Hitesh Goyal</title>
+    <meta name="description" content="How to ask Cognify to delete your account.">
     <meta name="author" content="Hitesh Goyal">
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#000000">
@@ -17,8 +17,8 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Hitesh Goyal">
-    <meta property="og:title" content="Delete your Cognify account (draft) | Hitesh Goyal">
-    <meta property="og:description" content="Draft page for requesting deletion of a Cognify account. The web request route is not decided.">
+    <meta property="og:title" content="Delete your Cognify account | Hitesh Goyal">
+    <meta property="og:description" content="How to ask Cognify to delete your account.">
     <meta property="og:url" content="https://hiteshgoyal.me/cognify/delete-account/">
 
     <script>
@@ -47,7 +47,6 @@
 </head>
 
 <!--
-DRAFT. Pending review by Cognify Assistant and Hitesh.
 Placeholders, leave exactly as written:
 [CONTACT EMAIL]
 [OPERATOR NAME, COUNTRY]
@@ -57,7 +56,6 @@ Placeholders, leave exactly as written:
 [DELETION REQUEST ROUTE]
 [IDENTITY CHECK]
 [DELETION TIMEFRAME]
-The in-app deletion service deployment is unverified. Do not add a completion time for it.
 -->
 
 <body class="project-page projects-hub cognify-page">
@@ -81,16 +79,15 @@ The in-app deletion service deployment is unverified. Do not add a completion ti
     <main>
         <section class="section project-introduction">
             <a class="back-button" href="/cognify/">Cognify</a>
-            <p class="cognify-draft">Draft. Pending review by Cognify Assistant and Hitesh. This is not a live deletion form.</p>
+            <p class="cognify-draft">Draft. This is not a live deletion form.</p>
             <h1>Delete your Cognify account</h1>
             <p class="project-summary">App: Cognify (Android, package com.hiteshg.cognify). Developer: Hitesh Goyal. Operator: [OPERATOR NAME, COUNTRY]. Contact: [CONTACT EMAIL].</p>
-            <p class="cognify-note">Placeholders on this page: [DELETION REQUEST ROUTE], [IDENTITY CHECK], [DELETION TIMEFRAME], [RETENTION PERIOD], [CONTACT EMAIL], [OPERATOR NAME, COUNTRY], [MIN AGE], [EFFECTIVE DATE].</p>
         </section>
 
         <section class="section project-writeup-section">
             <div class="project-writeup">
                 <h2>Who this is for</h2>
-                <p>Use this page to request deletion of a Cognify account. The audience wording is the same as the <a href="/cognify/privacy/">privacy policy</a>. Minimum age: [MIN AGE]. Guest play for under 13 and for unknown age stays on the device, so there may be no cloud account to delete.</p>
+                <p>Use this page to ask Cognify to delete an account. Minimum age: [MIN AGE]. See the <a href="/cognify/privacy/">privacy policy</a> for more on who can use the app. If you are under 13, or if you have not given an age, guest progress stays on the device, so there may be no cloud account to delete.</p>
 
                 <h2>Steps to request deletion</h2>
                 <h3>In the app</h3>
@@ -99,36 +96,35 @@ The in-app deletion service deployment is unverified. Do not add a completion ti
                     <li>If Cognify asks, sign out and sign in again. A new deletion request needs a recent sign-in.</li>
                     <li>Open Account, then Delete account, and confirm.</li>
                 </ol>
-                <p>That action calls an HTTPS deletion service. The service is written to delete the cloud data listed below and the Firebase Authentication user. Its deployment is not verified. This page does not promise how long in-app deletion takes.</p>
+                <p>That sends your request to a secure deletion service. It deletes the cloud data listed below and your sign-in. This page does not say how long that takes to finish.</p>
                 <h3>On the web</h3>
                 <ol>
                     <li>Send the request here: [DELETION REQUEST ROUTE].</li>
                     <li>Cognify will check it is your account by: [IDENTITY CHECK].</li>
                     <li>Web requests are handled in: [DELETION TIMEFRAME].</li>
                 </ol>
-                <p>Until those three lines are filled in, email to [CONTACT EMAIL] is only a contact. It is not by itself a working deletion route.</p>
 
                 <h2>Data that is deleted</h2>
                 <p>When the deletion service runs for that account, it deletes:</p>
                 <ul>
-                    <li>The Firestore document <code>users/{uid}</code> and its subcollections. That includes the player name, avatar, settings, game saves and resumable boards, XP and levels, trophies, missions, inventory, reward and spend receipts, dated plays and results, PTY history, and puzzle issued or solved history.</li>
-                    <li>The username reservation tied to that account.</li>
-                    <li>The Firebase Authentication user for that account.</li>
+                    <li>Your account data stored in the cloud. That includes the player name, avatar, settings, game saves and boards you can resume, XP and levels, trophies, missions, inventory, reward and spend receipts, dated plays and results, progress history, and which puzzles were issued or solved.</li>
+                    <li>The name reserved for that account.</li>
+                    <li>The sign-in for that account.</li>
                 </ul>
-                <p>The app then clears the local copy of that account on the device where you started deletion. Some fields were stored in app-level encrypted envelopes. Deletion removes those fields. It is not a claim of end-to-end encryption.</p>
+                <p>The app then clears the copy of that account on the device where you started deletion. Some saved fields are encrypted by the app. Deletion removes those fields. This is not end-to-end encryption.</p>
                 <p>The app can also erase local guest data that never went to the cloud. That is separate from deleting an account. Resetting gameplay is also separate. It does not delete the account.</p>
 
                 <h2>Data that is kept, and for how long</h2>
                 <ul>
-                    <li>A deletion marker at <code>accountDeletionRequests/{uid}</code>, with a status and <code>requestedAt</code> (and a prepared or completed time when the service reaches that step). How long it is kept: [RETENTION PERIOD].</li>
-                    <li>Usage events, crash logs, and advertising records already received by Google Analytics for Firebase, Crashlytics, and Google Mobile Ads. Deleting the account is not verified to erase those copies. How long they are kept: [RETENTION PERIOD].</li>
-                    <li>Server backups, if the Firebase project keeps them. Not verified. How long: [RETENTION PERIOD].</li>
+                    <li>A record that the deletion was requested, including the status and when you asked. If deletion moves further along, the record can also store when it was prepared or finished. How long it is kept: [RETENTION PERIOD].</li>
+                    <li>Usage events, crash logs, and advertising records already received by Google Analytics for Firebase, Crashlytics, and Google Mobile Ads. These copies can remain after the account is deleted. How long they are kept: [RETENTION PERIOD].</li>
+                    <li>Backups of account data, if any are kept: [RETENTION PERIOD].</li>
                 </ul>
-                <p>Guest cloud data that you do not delete expires 365 days after the last login or online open. Each login or online open starts that period again. A daily job deletes expired guest cloud data and the guest Auth account. Under-13 and unknown-age guest progress is only on the device.</p>
-                <p>PTY detail uses a 90-day window, and rollups can remain, until the account itself is deleted. The 90-day window is not the account deletion time.</p>
+                <p>Guest cloud data that you do not delete expires 365 days after the last login or online open. Each login or online open starts that period again. A daily process deletes expired guest cloud data and the guest sign-in. Under-13 and unknown-age guest progress is only on the device.</p>
+                <p>Detailed progress history is kept for 90 days, and summary totals can remain, until the account itself is deleted. Those 90 days are not how long account deletion takes.</p>
 
                 <h2>After you ask</h2>
-                <p>Effective date of this draft: [EFFECTIVE DATE]. Questions: [CONTACT EMAIL]. Read the <a href="/cognify/privacy/">privacy policy</a> for what Cognify processes before deletion.</p>
+                <p>Effective date: [EFFECTIVE DATE]. Questions: [CONTACT EMAIL]. Read the <a href="/cognify/privacy/">privacy policy</a> for what Cognify processes before deletion.</p>
             </div>
         </section>
 

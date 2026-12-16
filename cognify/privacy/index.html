@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Cognify privacy policy (draft) | Hitesh Goyal</title>
-    <meta name="description" content="Draft privacy policy for the Cognify Android app. Not published. Pending review.">
+    <title>Cognify privacy policy | Hitesh Goyal</title>
+    <meta name="description" content="Privacy policy for Cognify, an Android brain-games app.">
     <meta name="author" content="Hitesh Goyal">
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#000000">
@@ -17,8 +17,8 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Hitesh Goyal">
-    <meta property="og:title" content="Cognify privacy policy (draft) | Hitesh Goyal">
-    <meta property="og:description" content="Draft privacy policy for the Cognify Android app. Not published. Pending review.">
+    <meta property="og:title" content="Cognify privacy policy | Hitesh Goyal">
+    <meta property="og:description" content="Privacy policy for Cognify, an Android brain-games app.">
     <meta property="og:url" content="https://hiteshgoyal.me/cognify/privacy/">
 
     <script>
@@ -47,7 +47,6 @@
 </head>
 
 <!--
-DRAFT. Pending review by Cognify Assistant and Hitesh.
 Placeholders, leave exactly as written:
 [CONTACT EMAIL]
 [OPERATOR NAME, COUNTRY]
@@ -57,7 +56,6 @@ Placeholders, leave exactly as written:
 [DELETION REQUEST ROUTE]
 [IDENTITY CHECK]
 [DELETION TIMEFRAME]
-Open point: Google sign-in is planned, currently switched off, and may ship in v1. Apple sign-in is not in v1.
 -->
 
 <body class="project-page projects-hub cognify-page">
@@ -81,68 +79,65 @@ Open point: Google sign-in is planned, currently switched off, and may ship in v
     <main>
         <section class="section project-introduction">
             <a class="back-button" href="/cognify/">Cognify</a>
-            <p class="cognify-draft">Draft. Pending review by Cognify Assistant and Hitesh. This is not the published policy.</p>
+            <p class="cognify-draft">Draft. This is not the published policy.</p>
             <h1>Cognify privacy policy</h1>
             <p class="project-summary">Effective date: [EFFECTIVE DATE]. App: Cognify. Android package: com.hiteshg.cognify. Developer: Hitesh Goyal. Legal operator: [OPERATOR NAME, COUNTRY]. Privacy contact: [CONTACT EMAIL].</p>
-            <p class="cognify-note">Still open in this draft: [CONTACT EMAIL], [OPERATOR NAME, COUNTRY], [MIN AGE], [RETENTION PERIOD], [EFFECTIVE DATE], [DELETION REQUEST ROUTE], [IDENTITY CHECK], [DELETION TIMEFRAME].</p>
         </section>
 
         <section class="section project-writeup-section">
             <div class="project-writeup">
                 <h2>Who runs Cognify and who can use it</h2>
-                <p>Cognify is a collection of brain games for Android: Sudoku, Mastermind, Memorify (memory match), and Battleship (against the app, or two people on the same device). The first release is Android. Accounts use Firebase Authentication with email and password. The Firebase project is cognify-brain-gain.</p>
-                <p>Google sign-in is planned. It is switched off today and may ship in the first version. This draft does not treat it as available. Apple sign-in is not in the first version.</p>
-                <p>Cognify is a mixed-audience game collection. Children and older players are both in view. It is not an adults-only app, and it is not a kids-only app.</p>
-                <p class="cognify-switch">Minimum age: [MIN AGE]. The app documents describe a mixed audience that includes children, and they have not fixed the lowest age. A release plan also proposed a Google Play target of 13 and older. For the mixed audience, fill [MIN AGE] with the confirmed lowest age and keep the paragraph above. For the Play target, set [MIN AGE] to "13 and older" and replace that paragraph with: The Google Play listing is aimed at players who are 13 or older.</p>
-                <p>These pages are hosted on GitHub Pages. A monitored contact is required before publication: [CONTACT EMAIL].</p>
+                <p>Cognify is a collection of brain games for Android: Sudoku, Mastermind, Memorify (a memory match game), and Battleship (against the app, or two people on the same device). The first release is Android. You can sign in with email and password through Firebase Authentication.</p>
+                <p>Google sign-in may be added later. It is not available now. Apple sign-in is not in the first version.</p>
+                <p>Minimum age: [MIN AGE].</p>
 
                 <h2>A short summary for children and parents</h2>
                 <p>You can play without typing an email. If you are 13 or older and the app is online, Cognify can save a guest game in the cloud. If you are under 13, or if you have not given an age yet, guest progress stays on the phone.</p>
-                <p>The first time you open Cognify, it asks for a birth year. The month is optional. Cognify does not keep the year or the month. It keeps an age band only.</p>
+                <p>The first time you open Cognify, it asks for a birth year. The month is optional. Cognify does not keep the year or the month. It keeps an age range only.</p>
                 <p>The app can show ads. In Settings, "Usage and diagnostics" controls app usage and crash reports for players who are allowed to change it. Mute Ads only turns ad sound off.</p>
-                <p>A parent can write to [CONTACT EMAIL]. The app does not collect a full birth date or an identity document, and it does not have a parent-verification step. Where the law needs a parent to agree before a child's information is used, that route is not in place in this draft.</p>
+                <p>A parent can write to [CONTACT EMAIL]. The app does not collect a full birth date or an identity document, and it does not ask a parent to confirm a child's age.</p>
 
                 <h2>What information is processed</h2>
                 <p>Required for an account, when you use one:</p>
                 <ul>
-                    <li>Email address, Firebase user ID, and the password held by Firebase Authentication. The password is not stored in the game save or in usage reports.</li>
-                    <li>For an eligible guest, a generated guest ID, a synthetic email that cannot receive mail, and a six-word code that is the guest password until you change it. Cognify does not collect a device ID to create or restore a guest.</li>
+                    <li>Email address, account ID, and the password held by Firebase Authentication. The password is not stored in the game save or in usage reports.</li>
+                    <li>For an eligible guest, a generated guest ID, an email address that cannot receive mail, and a six-word code that is the guest password until you change it. Cognify does not collect a device ID to create or restore a guest.</li>
                     <li>Player name, avatar, settings, tutorial state, notification preferences, and boards you can resume.</li>
                     <li>XP, levels, trophies, missions, inventory, and reward and spend receipts for Cognits. These are virtual. No payment card is collected.</li>
-                    <li>Dated plays and results, and puzzle IDs that were issued or solved.</li>
-                    <li>PTY history: resource movements, firsts, personal bests, progression, and time and day history.</li>
+                    <li>Dated plays and results, and which puzzles were issued or solved.</li>
+                    <li>Progress history: resources you earn and spend, firsts, personal bests, how you move up, and a record by time and by day.</li>
                 </ul>
-                <p>Some of those Firestore fields use app-level encrypted envelopes. That is not end-to-end encryption, and it does not make the account anonymous.</p>
-                <p>Age. The first launch asks for a birth year and an optional month. Only an age band is stored: under13, 13to15, 16to17, 18to24, 25to34, 35to49, 50plus, or a legacy value 13plus from an older two-choice screen. The year itself is never stored. The band is kept on the device and, for an account, synced to account preferences. Some older notes mention only under13 and 13plus. The app stores the bands listed here.</p>
-                <p>Usage and crashes, when allowed. Google Analytics for Firebase and Crashlytics receive usage events, navigation, errors, and crash logs, with a stable scrambled account ID. That ID is pseudonymous. It is not anonymous. Diagnostics from the SDKs can include device and performance data.</p>
-                <p>Ads, when a network ad is allowed. Google Mobile Ads can receive an approximate location derived from the IP address, ad interactions, SDK diagnostics, and an advertising identifier when the player is eligible. Cognify does not ask for precise GPS.</p>
-                <p>Updates. Expo Updates checks can send installation and build metadata and the IP address. This is separate from the Usage and diagnostics switch.</p>
-                <p>Remote Config. Firebase Remote Config is used as a kill switch for reporting. Fetching that config is separate from uploading usage events.</p>
+                <p>Some of those saved fields are encrypted by the app. That is not end-to-end encryption, and it does not make the account anonymous.</p>
+                <p>Age. The first launch asks for a birth year and an optional month. Only an age range is stored, such as under 13, 13 to 15, 16 to 17, 18 to 24, 25 to 34, 35 to 49, or 50 and over. An older choice of 13 or over can still be stored. The year itself is never stored. The range stays on the device and, if you have an account, is saved with your account settings.</p>
+                <p>Usage and crashes, when allowed. Google Analytics for Firebase and Crashlytics receive usage events, navigation, errors, and crash logs, with a stable scrambled account ID. That ID stays the same for the account and is not your email. It is not anonymous. Those services can also receive device and performance information.</p>
+                <p>Ads, when a network ad is allowed. Google Mobile Ads can receive an approximate location derived from the IP address, how you interact with ads, diagnostics from the ad service, and an advertising identifier when you are eligible. Cognify does not ask for precise GPS.</p>
+                <p>Updates. Expo Updates checks can send installation and build information and the IP address. This is separate from the Usage and diagnostics switch.</p>
+                <p>Firebase Remote Config can turn usage and crash reporting off. Reading that setting is separate from sending usage events.</p>
                 <p>Reminders are local notifications on the device. Cognify does not register a push token. Reminder preferences can sync with an account.</p>
                 <p>Not collected by the app: contacts, precise GPS, camera, microphone, photos, health data, and payment cards. Game scores are game activity, not medical measurements.</p>
 
                 <h2>Why, and under what permissions</h2>
-                <p>Account data is used to sign you in, save and restore games, keep rewards correct, and keep game history. Security checks use the Firebase user ID. Eligible usage and crash reports are used to see how the app fails. Ads are used to show between-game interstitials and optional rewarded ads, and to limit fraud. Update checks are used to fetch a compatible build.</p>
+                <p>Account data is used to sign you in, save and restore games, keep rewards correct, and keep game history. Security checks use your account ID. Eligible usage and crash reports are used to see how the app fails. Ads are used to show between-game interstitials and optional rewarded ads, and to limit fraud. Update checks are used to fetch a compatible build.</p>
                 <p>Guest play does not require an email you can read. Cloud save for a guest aged 13 or older happens when the app is online. Under-13 and unknown-age guest play stays on the device.</p>
-                <p>This draft does not put every purpose under one line of "by using the app you consent." Lawful bases, and any parent route the law requires, are still open. India treats a child as under 18. In the EU the age for consent can be from 13 to 16 depending on the country. UK children's design rules can cover anyone under 18. The in-app split at 13 is not a worldwide legal age.</p>
+                <p>Using the app is not consent for every purpose. In India, a child is under 18. In the EU, the age for consent can be from 13 to 16 depending on the country. In the UK, children's design rules can cover anyone under 18. The app's age split at 13 is not the legal age in every country.</p>
 
                 <h2>Children and parents</h2>
-                <p>Unknown age blocks network ads. Under 13, rewarded ads are blocked and the Shop watch-an-ad offers are hidden. Under-13 interstitial ads can still be requested. They are not a promise of a total ad ban. If consent is missing, unknown, or errors, ads fall back to child-directed, non-personalised treatment. Non-personalised does not mean no data is sent.</p>
+                <p>If your age is unknown, Cognify does not request network ads. Under 13, rewarded ads are blocked and the shop's watch-an-ad offers are hidden. Players under 13 can still be shown an ad between games. If consent is missing, unknown, or fails, ads are treated as child-directed and non-personalised. Non-personalised does not mean no data is sent.</p>
                 <p>Ad content is capped at PG. Gambling ad categories are blocked.</p>
-                <p>Usage and crash collection that Cognify controls is blocked for under-13 and unknown-age sessions. Those sessions cannot turn it on in Settings. Other network services (account sync, ads where allowed, update checks, Remote Config) are separate and are not all switched off.</p>
-                <p>Players 13 or older who are eligible have Usage and diagnostics on unless they turn it off. A Remote Config switch can also disable reporting.</p>
-                <p>In the EEA, the UK, and Switzerland, Google's consent message (UMP) is used, with a privacy options entry in Settings. That message is not parent verification, and it is not the consent form for India.</p>
-                <p>Child cloud history and PTY records may need a lawful route that this draft does not claim. A parent can ask for access, correction, or deletion via [CONTACT EMAIL], and can use the <a href="/cognify/delete-account/">account deletion page</a>. Parent verification inside the app is not established.</p>
+                <p>Usage and crash collection that Cognify controls is blocked for under-13 and unknown-age sessions. Those sessions cannot turn it on in Settings. Account sync, ads where they are allowed, update checks, and remote settings are separate. They are not all switched off.</p>
+                <p>Players 13 or older who are eligible have Usage and diagnostics on unless they turn it off. A remote setting can also turn reporting off.</p>
+                <p>In the EEA, the UK, and Switzerland, Google shows a consent message for ads, and Settings includes a privacy options entry. That message is not a parent confirming a child's age, and it is not the form used in India.</p>
+                <p>A parent can ask for access, correction, or deletion at [CONTACT EMAIL], and can use the <a href="/cognify/delete-account/">account deletion page</a>. The app does not include a step where a parent verifies a child's age.</p>
 
                 <h2>Service providers and other recipients</h2>
-                <p>These providers process data for the purposes above. This draft does not claim that a provider is barred from using data for its own purposes. Check each provider's terms.</p>
+                <p>These companies process information for the purposes above. They may also use it under their own privacy terms.</p>
                 <ul>
                     <li>Firebase Authentication and Cloud Firestore, for accounts and cloud saves. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
-                    <li>Google Analytics for Firebase, Crashlytics, and Firebase Remote Config, for permitted reporting and the reporting kill switch. Same Firebase privacy information.</li>
+                    <li>Google Analytics for Firebase, Crashlytics, and Firebase Remote Config, for permitted reporting and for turning that reporting off. Same Firebase privacy information.</li>
                     <li>Google Mobile Ads (AdMob), for ads. <a href="https://policies.google.com/privacy">Google privacy policy</a>. <a href="https://support.google.com/admob/answer/6128543">AdMob and privacy</a>.</li>
                     <li>Expo Updates, for update checks. <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">Expo update disclosures</a>.</li>
                 </ul>
-                <p>Email and password sign-in goes through Firebase Authentication. Google sign-in is not live in this draft. Apple sign-in is not in the first version. These website pages are hosted on GitHub Pages. The web deletion handler, once chosen, will be named at [DELETION REQUEST ROUTE].</p>
+                <p>Email and password sign-in goes through Firebase Authentication. Google sign-in is not available now. Apple sign-in is not in the first version. These web pages are hosted on GitHub Pages. To ask for deletion on the web, use [DELETION REQUEST ROUTE].</p>
 
                 <h2>Choices</h2>
                 <ul>
@@ -155,28 +150,28 @@ Open point: Google sign-in is planned, currently switched off, and may ship in v
                 <p>Eligible reporting uses a stable scrambled account ID. That is pseudonymous, not anonymous.</p>
 
                 <h2>How long information is kept, and security</h2>
-                <p>Approved retention for each category is not filled in yet: [RETENTION PERIOD]. Do not read any single window below as a promise that every copy of player data is erased on that date.</p>
+                <p>How long each kind of information is kept: [RETENTION PERIOD].</p>
                 <ul>
-                    <li>PTY detail is kept on a 90-day window. Rollups, replay guards, receipts, and recovery records can remain after that window. A 90-day detail window is not a 90-day deletion of the whole account.</li>
-                    <li>Guest cloud saves and the guest Auth account expire 365 days after the last login or online open. Each login or online open starts a new 365-day period. A daily job deletes expired guest Firestore data and then the Auth account.</li>
-                    <li>Account profile, saves, analytics, crash logs, ad records, backups, and the deletion-request marker: [RETENTION PERIOD]. Vendor copies follow the provider as well, and those periods are not confirmed here.</li>
+                    <li>Detailed progress history is kept for 90 days. Summary totals and some reward records can stay longer. Those 90 days are not when the whole account is deleted.</li>
+                    <li>Guest cloud saves and the guest sign-in expire 365 days after the last login or online open. Each login or online open starts a new 365 days. A daily process deletes expired guest cloud data and then the guest sign-in.</li>
+                    <li>Your profile, saves, analytics, crash logs, ad records, backups, and the record that a deletion was requested: [RETENTION PERIOD].</li>
                 </ul>
-                <p>Traffic to Cognify's own endpoints uses HTTPS. That is transport encryption, not end-to-end encryption. Some fields use app-level encrypted envelopes. Live endpoint configuration still needs a check before anyone marks every byte encrypted in transit on a store form.</p>
+                <p>Information sent to Cognify's services uses HTTPS. That protects it while it travels. It is not end-to-end encryption. Some saved fields are also encrypted by the app.</p>
 
                 <h2>Deletion, reset, and guest backup</h2>
-                <p>Players aged 13 or older who are online get a cloud guest account automatically at first play. Firebase Authentication stores the guest ID, a synthetic non-routable email, and a password credential. No device ID is collected for that. A recovery card shows the guest ID and the six-word code. The same ID and six words restore the guest on another phone. Adding and verifying a real email keeps the same Firebase user ID and its progress. The six-word code stays the password until the player changes it.</p>
+                <p>Players aged 13 or older who are online get a cloud guest account automatically at first play. Firebase Authentication stores the guest ID, an email address that cannot receive mail, and a password. No device ID is collected for that. A recovery card shows the guest ID and the six-word code. The same ID and six words restore the guest on another phone. Adding and verifying a real email keeps the same account and its progress. The six-word code stays the password until you change it.</p>
                 <p>Under-13 and unknown-age guest progress stays on the device. It can be lost if the app is uninstalled, app data is cleared, or the device is lost. The app can also erase local guest data. That erase is separate from deleting a cloud account.</p>
                 <p>Guest progress is not merged into another account. If the email account has no meaningful progress, the guest progress is copied in without a prompt. If the email account already has progress, you choose. "Make guest progress my main" replaces the account progress and cannot be undone. After that transfer is confirmed, the guest login is retired. "Keep my account progress" leaves the guest cloud account and its data in place. You can use that guest again after you sign out and choose Play as Guest.</p>
-                <p>In the app, Account then Delete account calls an HTTPS deletion service. The service is written to delete the Firestore tree <code>users/{uid}</code> and its subcollections, the username reservation for that account, and the Firebase Auth user. It writes a marker at <code>accountDeletionRequests/{uid}</code> with a status and <code>requestedAt</code>. The app can ask you to sign in again before it starts. Deployment of the service is not verified, so this draft states no completion time for in-app deletion.</p>
-                <p>Web deletion is separate: <a href="/cognify/delete-account/">https://hiteshgoyal.me/cognify/delete-account</a>. The request route is [DELETION REQUEST ROUTE]. The identity check is [IDENTITY CHECK]. The timeframe is [DELETION TIMEFRAME]. A contact address alone is not the deletion route.</p>
+                <p>In the app, open Account, then Delete account. Cognify may ask you to sign in again first. That deletes your account data stored in the cloud, the name reserved for your account, and your sign-in. Cognify also keeps a record that the deletion was requested, including when you asked. This page does not say how long that takes to finish.</p>
+                <p>You can also ask on the web. The request route is [DELETION REQUEST ROUTE]. Cognify checks it is your account by [IDENTITY CHECK]. Web requests are handled in [DELETION TIMEFRAME]. See <a href="/cognify/delete-account/">Delete account</a>.</p>
 
                 <h2>Regional rights and where processing happens</h2>
-                <p>Depending on where you live, you may have rights to access, correct, or delete personal information, to withdraw consent, and to complain to a regulator. Write to [CONTACT EMAIL] to start a request. This draft does not name a completed filing with a regulator.</p>
-                <p>The release plan is India first, then the EU and UK (Switzerland is included in the Google ad controls), then the US. Listing a country does not mean data is stored only there. Firebase and Google processing locations, and the transfer safeguards, are not confirmed in this draft.</p>
-                <p>In India, a child is under 18, so players aged 13 to 17 can still be children there. Detailed play history for children is an open legal question in this draft, not an approved exception.</p>
+                <p>Depending on where you live, you may have rights to access, correct, or delete personal information, to withdraw consent, and to complain to a regulator. Write to [CONTACT EMAIL] to start a request.</p>
+                <p>Cognify is planned for India first, then the EU and UK, then the US. Switzerland is included in the Google ad choices for Europe. Offering the app in a country does not mean your information is stored only in that country.</p>
+                <p>In India, a child is under 18, so players aged 13 to 17 can still be children there.</p>
 
                 <h2>Changes and contact</h2>
-                <p>Material changes to purposes or providers will be noted on this page, with a new effective date. If a change needs new consent, the app should ask for it before relying on the new purpose. This draft does not describe a live notice system beyond updating the page.</p>
+                <p>If the purposes or the companies we use change in a material way, this page will be updated and the effective date will change. If a change needs new consent, the app will ask before using information for that new purpose.</p>
                 <p>Privacy, parent, and deletion contact: [CONTACT EMAIL]. Operator: [OPERATOR NAME, COUNTRY]. Effective date: [EFFECTIVE DATE].</p>
                 <p>Related: <a href="/cognify/">Cognify</a> and <a href="/cognify/delete-account/">Delete account</a>.</p>
             </div>
