@@ -88,7 +88,7 @@ Placeholders, leave exactly as written:
             <div class="project-writeup">
                 <h2>Who runs Cognify and who can use it</h2>
                 <p>Cognify is a collection of brain games for Android: Sudoku, Mastermind, Memorify (a memory match game), and Battleship (against the app, or two people on the same device). The first release is Android. You can sign in with email and password through Firebase Authentication.</p>
-                <p>Google sign-in may be added later. It is not available now. Apple sign-in is not in the first version.</p>
+                <p>Google sign-in may be offered as an optional sign-in method. Apple sign-in is not in the first version.</p>
                 <p>Minimum age: [MIN AGE].</p>
 
                 <h2>A short summary for children and parents</h2>
@@ -137,7 +137,7 @@ Placeholders, leave exactly as written:
                     <li>Google Mobile Ads (AdMob), for ads. <a href="https://policies.google.com/privacy">Google privacy policy</a>. <a href="https://support.google.com/admob/answer/6128543">AdMob and privacy</a>.</li>
                     <li>Expo Updates, for update checks. <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">Expo update disclosures</a>.</li>
                 </ul>
-                <p>Email and password sign-in goes through Firebase Authentication. Google sign-in is not available now. Apple sign-in is not in the first version. These web pages are hosted on GitHub Pages. To ask for deletion on the web, use [DELETION REQUEST ROUTE].</p>
+                <p>Email and password sign-in, and Google sign-in where it is offered, go through Firebase Authentication and Google. Apple sign-in is not in the first version. These web pages are hosted on GitHub Pages. To ask for deletion on the web, use [DELETION REQUEST ROUTE].</p>
 
                 <h2>Choices</h2>
                 <ul>
@@ -145,7 +145,7 @@ Placeholders, leave exactly as written:
                     <li>Usage and diagnostics, in Settings, for eligible older players. Off does not delete reports already received, and it does not stop saves, ads, update checks, or every vendor's own diagnostics.</li>
                     <li>Ad choices. In the EEA, the UK, and Switzerland, use the privacy options entry in Settings. Mute Ads only changes sound.</li>
                     <li>Notification permission controls local reminders only.</li>
-                    <li>Delete an account in the app, or request deletion on the web. See <a href="/cognify/delete-account/">Delete account</a>. Resetting gameplay is a different action from deleting an account.</li>
+                    <li>Request deletion on the web. See <a href="/cognify/delete-account/">Delete account</a>. In the app, Delete account starts the same request. Resetting gameplay is a different action from deleting an account.</li>
                 </ul>
                 <p>Eligible reporting uses a stable scrambled account ID. That is pseudonymous, not anonymous.</p>
 
@@ -162,8 +162,8 @@ Placeholders, leave exactly as written:
                 <p>Players aged 13 or older who are online get a cloud guest account automatically at first play. Firebase Authentication stores the guest ID, an email address that cannot receive mail, and a password. No device ID is collected for that. A recovery card shows the guest ID and the six-word code. The same ID and six words restore the guest on another phone. Adding and verifying a real email keeps the same account and its progress. The six-word code stays the password until you change it.</p>
                 <p>Under-13 and unknown-age guest progress stays on the device. It can be lost if the app is uninstalled, app data is cleared, or the device is lost. The app can also erase local guest data. That erase is separate from deleting a cloud account.</p>
                 <p>Guest progress is not merged into another account. If the email account has no meaningful progress, the guest progress is copied in without a prompt. If the email account already has progress, you choose. "Make guest progress my main" replaces the account progress and cannot be undone. After that transfer is confirmed, the guest login is retired. "Keep my account progress" leaves the guest cloud account and its data in place. You can use that guest again after you sign out and choose Play as Guest.</p>
-                <p>In the app, open Account, then Delete account. Cognify may ask you to sign in again first. That deletes your account data stored in the cloud, your username, and your sign-in. Cognify also keeps a record that the deletion was requested, including when you asked. This page does not say how long that takes to finish.</p>
-                <p>You can also ask on the web. The request route is [DELETION REQUEST ROUTE]. Cognify checks it is your account by [IDENTITY CHECK]. Web requests are handled in [DELETION TIMEFRAME]. See <a href="/cognify/delete-account/">Delete account</a>.</p>
+                <p>Ask for deletion at [DELETION REQUEST ROUTE]. Cognify checks it is your account by [IDENTITY CHECK]. Requests are handled in [DELETION TIMEFRAME]. See <a href="/cognify/delete-account/">Delete account</a>.</p>
+                <p>In the app, you can open Account, then Delete account, to start a deletion request. Cognify may ask you to sign in again first. That request is handled through the same process, within [DELETION TIMEFRAME]. When the request is completed, Cognify deletes your account data stored in the cloud, your username, and your sign-in, and keeps a record that the deletion was requested, including when you asked.</p>
 
                 <h2>Regional rights and where processing happens</h2>
                 <p>Depending on where you live, you may have rights to access, correct, or delete personal information, to withdraw consent, and to complain to a regulator. Write to [CONTACT EMAIL] to start a request.</p>
