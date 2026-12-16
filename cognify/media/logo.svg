@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Cognify logo">
+  <rect width="1024" height="1024" fill="#070812"/>
+  <g fill="none" stroke="#8578D8" stroke-linecap="butt">
+    <path d="M 482.732 796.466 A 280 280 0 1 1 767.793 631.886" stroke-width="18" opacity="0.28"/>
+    <path d="M 488.794 738.784 A 222 222 0 1 1 714.807 608.296" stroke-width="30" opacity="0.58"/>
+    <path d="M 499.666 635.353 A 118 118 0 1 1 619.798 565.994" stroke-width="112"/>
+  </g>
+</svg>
