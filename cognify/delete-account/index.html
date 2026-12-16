@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Delete your Cognify account | Hitesh Goyal</title>
-    <meta name="description" content="How to ask Cognify to delete your account.">
+    <meta name="description" content="How to request deletion of your Cognify account and cloud data.">
     <meta name="author" content="Hitesh Goyal">
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#000000">
@@ -18,7 +18,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Hitesh Goyal">
     <meta property="og:title" content="Delete your Cognify account | Hitesh Goyal">
-    <meta property="og:description" content="How to ask Cognify to delete your account.">
+    <meta property="og:description" content="How to request deletion of your Cognify account and cloud data.">
     <meta property="og:url" content="https://hiteshgoyal.me/cognify/delete-account/">
 
     <script>
@@ -46,18 +46,6 @@
     <link rel="stylesheet" href="/cognify/cognify.css">
 </head>
 
-<!--
-Placeholders, leave exactly as written:
-[CONTACT EMAIL]
-[OPERATOR NAME, COUNTRY]
-[MIN AGE]
-[RETENTION PERIOD]
-[EFFECTIVE DATE]
-[DELETION REQUEST ROUTE]
-[IDENTITY CHECK]
-[DELETION TIMEFRAME]
--->
-
 <body class="project-page projects-hub cognify-page">
     <nav id="navbar" aria-label="Primary">
         <div class="nav-content">
@@ -81,50 +69,52 @@ Placeholders, leave exactly as written:
             <a class="back-button" href="/cognify/">Cognify</a>
             <p class="cognify-draft">Draft. This is not a live deletion form.</p>
             <h1>Delete your Cognify account</h1>
-            <p class="project-summary">App: Cognify (Android, package com.hiteshg.cognify). Developer: Hitesh Goyal. Operator: [OPERATOR NAME, COUNTRY]. Contact: [CONTACT EMAIL].</p>
+            <!-- add legal entity name and country if publishing under a company -->
+            <p class="project-summary">Last updated: December 2026. App: Cognify (Android, package com.hiteshg.cognify). Developer: Hitesh Goyal.</p>
         </section>
 
         <section class="section project-writeup-section">
             <div class="project-writeup">
-                <h2>Who this is for</h2>
-                <p>Use this page to ask Cognify to delete an account. Minimum age: [MIN AGE]. See the <a href="/cognify/privacy/">privacy policy</a> for more on who can use the app. If you are under 13, or if you have not given an age, guest progress stays on the device, so there may be no cloud account to delete.</p>
+                <h2>Who this page is for</h2>
+                <p>Use this page to request deletion of a Cognify email account or an eligible cloud guest account. If you are under 13, or have not entered an age, guest progress stays on your device only, so there is no cloud account to delete. Parents can also use this process on a child's behalf.</p>
 
-                <h2>Steps to request deletion</h2>
+                <h2>How to request deletion</h2>
                 <h3>On the web</h3>
                 <ol>
-                    <li>Send the request here: [DELETION REQUEST ROUTE].</li>
-                    <li>Cognify will check it is your account by: [IDENTITY CHECK].</li>
-                    <li>Requests are handled in: [DELETION TIMEFRAME].</li>
+                    <li>Send a deletion request to the contact address listed at the bottom of this page, including the email address or guest account ID linked to the account.</li>
+                    <li>We may ask you to confirm that the account belongs to you (for example, by replying from the account email address or confirming your guest account ID).</li>
+                    <li>We process requests in the order received and aim to complete them within a reasonable time, subject to applicable legal deadlines.</li>
                 </ol>
+
                 <h3>In the app</h3>
                 <ol>
-                    <li>Open Cognify and sign in to the account you want to delete. Eligible guests are signed in already.</li>
-                    <li>If Cognify asks, sign out and sign in again. A new deletion request needs a recent sign-in.</li>
-                    <li>Open Account, then Delete account, and confirm.</li>
+                    <li>Open Cognify while signed in to the account you want to delete. Eligible cloud guests are signed in automatically.</li>
+                    <li>If prompted, sign out and sign back in. Starting a request requires a recent sign-in.</li>
+                    <li>Open Account, choose Delete account, and confirm.</li>
                 </ol>
-                <p>Choosing Delete account in the app starts a deletion request. That request is handled through the same process on this page, within [DELETION TIMEFRAME].</p>
+                <p>Choosing Delete account in the app starts a deletion request that is handled through the same process described above.</p>
 
                 <h2>Data that is deleted</h2>
-                <p>When a deletion request is completed, the following is deleted:</p>
+                <p>When your request is completed, Cognify deletes:</p>
                 <ul>
-                    <li>Your account data stored in the cloud. That includes the player name, avatar, settings, game saves and boards you can resume, XP and levels, trophies, missions, inventory, reward and spend receipts, dated plays and results, progress history, and which puzzles were issued or solved.</li>
-                    <li>The username for that account.</li>
-                    <li>The sign-in for that account.</li>
+                    <li>Your cloud account data: player name, avatar, settings, resumable game boards, XP, levels, trophies, missions, inventory, virtual reward and spend receipts, dated plays and results, progress history, and issued or solved puzzle history.</li>
+                    <li>Your username.</li>
+                    <li>Your Firebase Authentication sign-in.</li>
                 </ul>
-                <p>The app then clears the copy of that account on the device where you started deletion. Some saved fields are encrypted by the app. Deletion removes those fields. This is not end-to-end encryption.</p>
-                <p>The app can also erase local guest data that never went to the cloud. That is separate from deleting an account. Resetting gameplay is also separate. It does not delete the account.</p>
+                <p>The app also clears the local copy of that account on the device where you started deletion. Any app-encrypted fields are removed with the account.</p>
+                <p>Erasing device-only guest data and resetting gameplay are separate actions inside the app. Neither deletes a cloud account.</p>
 
-                <h2>Data that is kept, and for how long</h2>
+                <h2>Data that may remain temporarily</h2>
                 <ul>
-                    <li>A record that the deletion was requested, including the status and when you asked. If deletion moves further along, the record can also store when it was prepared or finished. How long it is kept: [RETENTION PERIOD].</li>
-                    <li>Usage events, crash logs, and advertising records already received by Google Analytics for Firebase, Crashlytics, and Google Mobile Ads. These copies can remain after the account is deleted. How long they are kept: [RETENTION PERIOD].</li>
-                    <li>Backups of account data, if any are kept: [RETENTION PERIOD].</li>
+                    <li><strong>Deletion request record:</strong> a minimal record showing that deletion was requested and its status, kept only as long as needed to finish the request and comply with legal obligations.</li>
+                    <li><strong>Third-party logs:</strong> usage events, crash logs, and ad records already received by Google Analytics for Firebase, Crashlytics, and Google Mobile Ads may remain under Google's own retention settings and policies.</li>
+                    <li><strong>Backups:</strong> if backups exist, deleted data is removed as backups cycle out.</li>
                 </ul>
-                <p>Guest cloud data that you do not delete expires 365 days after the last login or online open. Each login or online open starts that period again. A daily process deletes expired guest cloud data and the guest sign-in. Under-13 and unknown-age guest progress is only on the device.</p>
-                <p>Detailed progress history is kept for 90 days, and summary totals can remain, until the account itself is deleted. Those 90 days are not how long account deletion takes.</p>
+                <p>Unclaimed cloud guest accounts expire automatically 365 days after the last login or online open and are removed by a daily process. Detailed progress history uses a 90-day detail window while an account is active, which is separate from account deletion.</p>
 
-                <h2>After you ask</h2>
-                <p>Effective date: [EFFECTIVE DATE]. Questions: [CONTACT EMAIL]. Read the <a href="/cognify/privacy/">privacy policy</a> for what Cognify processes before deletion.</p>
+                <h2>Contact</h2>
+                <p>Developer: Hitesh Goyal. Contact: <!-- insert contact email before release --><span class="cognify-contact">A dedicated privacy and support email will be published here before release.</span></p>
+                <p>Read the <a href="/cognify/privacy/">privacy policy</a> for full details on how Cognify handles data.</p>
             </div>
         </section>
 

@@ -1,24 +1,44 @@
-/* Cognify draft pages only. Colours follow the app mark and the violet accent. */
+/* Cognify draft pages only. Colours follow the site theme and the Cognify violet accent. */
 
 .cognify-page {
     --cognify-mark: #8578D8;
-    --cognify-accent: #5D55C7;
-    --cognify-accent-text: #5D55C7;
+    --cognify-accent: #5247B8;
+    --cognify-accent-text: #A29CFF;
     --cognify-on-accent: #ffffff;
     --cognify-ink: #070812;
+    --cognify-shot-bg: #121216;
+    --cognify-draft-bg: color-mix(in srgb, #8578D8 14%, var(--bg-surface));
+    --cognify-draft-border: color-mix(in srgb, #A29CFF 42%, var(--border));
+    --cognify-icon-border: color-mix(in srgb, #A29CFF 28%, var(--border));
     --cognify-radius: 12px;
 }
 
-:root[data-theme="dark"] .cognify-page {
-    --cognify-accent-text: #A29CFF;
+:root[data-theme="light"] .cognify-page {
+    --cognify-accent: #5247B8;
+    --cognify-accent-text: #5247B8;
+    --cognify-shot-bg: #F4F4F6;
+    --cognify-draft-bg: color-mix(in srgb, #5247B8 8%, var(--bg-surface));
+    --cognify-draft-border: color-mix(in srgb, #5247B8 32%, var(--border));
+    --cognify-icon-border: color-mix(in srgb, #5247B8 22%, var(--border));
+}
+
+@media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) .cognify-page {
+        --cognify-accent: #5247B8;
+        --cognify-accent-text: #5247B8;
+        --cognify-shot-bg: #F4F4F6;
+        --cognify-draft-bg: color-mix(in srgb, #5247B8 8%, var(--bg-surface));
+        --cognify-draft-border: color-mix(in srgb, #5247B8 32%, var(--border));
+        --cognify-icon-border: color-mix(in srgb, #5247B8 22%, var(--border));
+    }
 }
 
 .cognify-draft {
     margin: 0 0 1rem;
     padding: 10px 14px;
-    border: 1px solid color-mix(in srgb, var(--cognify-mark) 42%, var(--border));
+    border: 1px solid var(--cognify-draft-border);
     border-radius: 8px;
-    background: color-mix(in srgb, var(--cognify-mark) 12%, var(--bg-surface));
+    background: var(--cognify-draft-bg);
     color: var(--text-main);
     font-size: 0.92rem;
     line-height: 1.5;
@@ -27,22 +47,27 @@
 .cognify-brand {
     display: flex;
     align-items: center;
-    gap: 14px;
-    margin: 0 0 0.75rem;
+    gap: 16px;
+    margin: 0 0 0.9rem;
 }
 
 .cognify-icon {
     width: 72px;
     height: 72px;
     border-radius: 16px;
+    border: 1px solid var(--cognify-icon-border);
     flex: 0 0 auto;
     background: var(--cognify-ink);
+    box-shadow: var(--shadow-quiet);
 }
 
 .cognify-wordmark {
     display: block;
-    width: min(150px, 46vw);
-    height: auto;
+    height: 70px;
+    width: auto;
+    max-width: min(215px, 60vw);
+    color: var(--cognify-accent-text);
+    flex: 0 1 auto;
 }
 
 .cognify-store {
@@ -51,7 +76,7 @@
     justify-content: center;
     min-height: var(--touch);
     margin-top: 0.85rem;
-    padding: 10px 18px;
+    padding: 10px 20px;
     border-radius: var(--cognify-radius);
     background: var(--cognify-accent);
     color: var(--cognify-on-accent);
@@ -70,14 +95,17 @@
 
 .cognify-page .project-writeup a {
     color: var(--cognify-accent-text);
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
-.cognify-switch {
-    margin: 0 0 1rem;
-    padding: 12px 14px;
-    border-left: 3px solid var(--cognify-mark);
-    border-radius: 0 8px 8px 0;
-    background: color-mix(in srgb, var(--cognify-mark) 8%, transparent);
+.cognify-page .project-writeup a:hover,
+.cognify-page .project-writeup a:focus-visible {
+    opacity: 0.85;
+}
+
+.cognify-contact {
+    color: var(--text-main);
 }
 
 body.cognify-page main > .section > .cognify-features,
@@ -110,6 +138,7 @@ body.cognify-page main > .section > .cognify-shots {
 .cognify-features strong {
     display: block;
     margin-bottom: 0.2rem;
+    color: var(--text-main);
 }
 
 .cognify-features span {
@@ -136,7 +165,8 @@ body.cognify-page main > .section > .cognify-shots {
     height: auto;
     border: 1px solid var(--border);
     border-radius: 16px;
-    background: #F4F4F6;
+    background: var(--cognify-shot-bg);
+    box-shadow: var(--shadow-quiet);
 }
 
 @media (min-width: 1024px) {
@@ -158,6 +188,10 @@ body.cognify-page main > .section > .cognify-shots {
 }
 
 @media (max-width: 700px) {
+    .cognify-brand {
+        gap: 12px;
+    }
+
     .cognify-icon {
         width: 56px;
         height: 56px;
@@ -165,10 +199,17 @@ body.cognify-page main > .section > .cognify-shots {
     }
 
     .cognify-wordmark {
-        width: min(132px, 46vw);
+        height: 56px;
+        max-width: min(176px, 60vw);
+    }
+
+    .cognify-shots {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
     }
 
     .cognify-shots figure {
-        width: min(168px, 44vw);
+        width: auto;
     }
 }

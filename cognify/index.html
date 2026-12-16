@@ -77,13 +77,30 @@
             <a class="back-button" href="/">Home</a>
             <h1 class="cognify-brand">
                 <img class="cognify-icon" src="/cognify/media/icon.webp" width="192" height="192" alt="">
-                <img class="cognify-wordmark" src="/cognify/media/wordmark.svg" width="1158" height="522" alt="Cognify">
+                <svg class="cognify-wordmark" xmlns="http://www.w3.org/2000/svg" viewBox="36 64 1084 384" role="img" aria-label="Cognify">
+                    <defs>
+                        <mask id="cognify-hero-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="1158" height="522">
+                            <rect x="0" y="0" width="1158" height="522" fill="#ffffff"/>
+                            <circle cx="216" cy="230" r="72" fill="#000000"/>
+                            <path d="M192 258H268L392 314L332 400L192 320Z" fill="#000000"/>
+                            <path d="M192 258H270V420H192Z" fill="#000000"/>
+                        </mask>
+                    </defs>
+                    <g transform="translate(10, 26)">
+                        <g fill="none" stroke="currentColor" stroke-linecap="butt" mask="url(#cognify-hero-cutout)">
+                            <path d="M 197.652 410.045 A 181.5 181.5 0 1 1 382.457 303.366" stroke-width="8" opacity="0.10"/>
+                            <path d="M 199.792 389.679 A 161 161 0 1 1 363.744 294.963" stroke-width="15" opacity="0.36"/>
+                            <path d="M 205.356 336.748 A 107.75 107.75 0 1 1 315.038 273.733" stroke-width="72"/>
+                        </g>
+                    </g>
+                    <text x="411" y="316" fill="currentColor" font-family="Inter, SF Pro Display, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="224" font-weight="600" letter-spacing="-5">ognify</text>
+                </svg>
             </h1>
-            <p class="project-summary">Cognify is four brain games in one Android app: Sudoku, Mastermind, Memorify, and Battleship. Memorify is a memory match game. Battleship can be played against the app, or by two people on the same device.</p>
-            <p class="project-summary">You can play as a guest or with an account. Accounts can save progress in the cloud. The app has levels, XP, leagues (Pursuit), missions, achievements, and a shop that spends Cognits, a virtual currency. Styles change the look. Cognify is a game. It does not measure or claim to improve health or cognition.</p>
-            <!-- [PLAY STORE URL] -->
+            <p class="project-summary">Four brain games in one Android app: Sudoku, Mastermind, Memorify (memory match), and Battleship (against the app or two players on one device).</p>
+            <p class="project-summary">Start as a guest or sign in to sync progress in the cloud. Earn XP, climb Pursuit leagues, complete missions and achievements, and spend virtual Cognits on visual styles. Cognify is a game and does not measure or claim to improve health or cognition.</p>
+            <!-- replace span with Google Play Store link once live -->
             <p><span class="cognify-store">Coming soon on Google Play</span></p>
-            <p class="cognify-note">Closed testing comes first. A public listing is expected around mid-January 2027.</p>
+            <p class="cognify-note">Closed testing comes first. A public listing is planned around mid-January 2027.</p>
             <div class="node-links-bar">
                 <a class="btn btn-outline btn-tiny" href="/cognify/privacy/">Privacy policy</a>
                 <a class="btn btn-outline btn-tiny" href="/cognify/delete-account/">Delete account</a>
@@ -95,14 +112,14 @@
                 <h2 id="cognify-features-title">Features</h2>
             </div>
             <ul class="cognify-features">
-                <li><strong>Four games</strong><span>Sudoku, Mastermind, Memorify, and Battleship (against the app or local two player).</span></li>
-                <li><strong>Levels and XP</strong><span>Each game has levels. Play earns XP.</span></li>
-                <li><strong>Pursuit</strong><span>Leagues track mastery and the next rung.</span></li>
-                <li><strong>Missions and achievements</strong><span>Short goals, plus a shelf of achievements.</span></li>
-                <li><strong>Cognits and the shop</strong><span>Earn Cognits and spend them in the shop.</span></li>
-                <li><strong>Styles</strong><span>Violet is the default accent. Other styles include gold, sapphire, emerald, and cosmic.</span></li>
-                <li><strong>Progress</strong><span>Boards, results, and history can be kept. An account can sync them.</span></li>
-                <li><strong>Guest or account</strong><span>Start as a guest. An email account keeps the same progress when you add a real email to an eligible guest.</span></li>
+                <li><strong>Four games</strong><span>Sudoku, Mastermind, Memorify, and Battleship (solo or local two player).</span></li>
+                <li><strong>Levels and XP</strong><span>Play across difficulty tiers to earn XP and level up.</span></li>
+                <li><strong>Pursuit leagues</strong><span>Track mastery and climb through ranked tiers.</span></li>
+                <li><strong>Missions and achievements</strong><span>Short daily goals alongside long-term milestones.</span></li>
+                <li><strong>Cognits and shop</strong><span>Earn virtual Cognits through play and unlock items in the shop.</span></li>
+                <li><strong>Visual styles</strong><span>Violet by default, with gold, sapphire, emerald, cosmic, and more.</span></li>
+                <li><strong>Saved progress</strong><span>Resume unfinished boards and review play history.</span></li>
+                <li><strong>Guest or account</strong><span>Play right away as a guest, or link an email account for cloud sync.</span></li>
             </ul>
         </section>
 
@@ -113,31 +130,31 @@
             <ul class="cognify-shots">
                 <li>
                     <figure>
-                        <img src="/cognify/media/01-home-mosaic.webp" width="540" height="1170" alt="Cognify home with a Sudoku card, level, missions, achievements, and settings" loading="lazy" decoding="async">
+                        <img src="/cognify/media/01-home-mosaic.webp" width="540" height="1170" alt="Cognify home screen showing Sudoku, level, missions, achievements, and settings" loading="lazy" decoding="async">
                         <figcaption>Four brain games. One home.</figcaption>
                     </figure>
                 </li>
                 <li>
                     <figure>
-                        <img src="/cognify/media/02-sudoku-mid.webp" width="540" height="1170" alt="Sudoku board in progress, with an error count and a timer" loading="lazy" decoding="async">
+                        <img src="/cognify/media/02-sudoku-mid.webp" width="540" height="1170" alt="Sudoku board in progress with error counter and timer" loading="lazy" decoding="async">
                         <figcaption>Deduce. Don't guess.</figcaption>
                     </figure>
                 </li>
                 <li>
                     <figure>
-                        <img src="/cognify/media/03-mastermind-mid.webp" width="540" height="1170" alt="Mastermind guesses with exact and correct counts" loading="lazy" decoding="async">
+                        <img src="/cognify/media/03-mastermind-mid.webp" width="540" height="1170" alt="Mastermind guesses showing exact and misplaced peg counts" loading="lazy" decoding="async">
                         <figcaption>Crack the code.</figcaption>
                     </figure>
                 </li>
                 <li>
                     <figure>
-                        <img src="/cognify/media/04-memorify-mid.webp" width="540" height="1170" alt="Memorify board with one card face up" loading="lazy" decoding="async">
+                        <img src="/cognify/media/04-memorify-mid.webp" width="540" height="1170" alt="Memorify card grid with one card revealed" loading="lazy" decoding="async">
                         <figcaption>Find the pairs. Climb the ladder.</figcaption>
                     </figure>
                 </li>
                 <li>
                     <figure>
-                        <img src="/cognify/media/05-battleship-aim.webp" width="540" height="1170" alt="1 player Battleship screen while placing ships on the grid" loading="lazy" decoding="async">
+                        <img src="/cognify/media/05-battleship-aim.webp" width="540" height="1170" alt="One-player Battleship grid during ship placement" loading="lazy" decoding="async">
                         <figcaption>Hunt. Fire. Sink.</figcaption>
                     </figure>
                 </li>
