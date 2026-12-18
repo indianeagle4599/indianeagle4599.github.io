@@ -5,176 +5,183 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Cognify | Brain games | Hitesh Goyal</title>
+    <title>Cognify | Curated puzzle games</title>
     <meta name="description" content="Cognify is an Android curated puzzle games app with Sudoku, Mastermind, Memorify, and Battleship.">
     <meta name="author" content="Hitesh Goyal">
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#000000">
     <link rel="canonical" href="https://hiteshgoyal.me/cognify/">
 
-    <link rel="icon" type="image/svg+xml" href="/assets/hg-logo.svg">
-    <link rel="apple-touch-icon" href="/assets/hg-logo.svg">
+    <link rel="icon" type="image/webp" href="/cognify/media/icon.webp">
+    <link rel="apple-touch-icon" href="/cognify/media/icon.webp">
 
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Hitesh Goyal">
-    <meta property="og:title" content="Cognify | Brain games | Hitesh Goyal">
+    <meta property="og:site_name" content="Cognify">
+    <meta property="og:title" content="Cognify | Curated puzzle games">
     <meta property="og:description" content="Cognify is an Android curated puzzle games app with Sudoku, Mastermind, Memorify, and Battleship.">
     <meta property="og:url" content="https://hiteshgoyal.me/cognify/">
     <meta property="og:image" content="https://hiteshgoyal.me/cognify/media/01-home-mosaic.webp">
-    <meta property="og:image:alt" content="Four brain games. One home.">
+    <meta property="og:image:alt" content="Four puzzle games. One home.">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Cognify | Brain games | Hitesh Goyal">
+    <meta name="twitter:title" content="Cognify | Curated puzzle games">
     <meta name="twitter:description" content="Cognify is an Android curated puzzle games app with Sudoku, Mastermind, Memorify, and Battleship.">
     <meta name="twitter:image" content="https://hiteshgoyal.me/cognify/media/01-home-mosaic.webp">
-    <meta name="twitter:image:alt" content="Four brain games. One home.">
+    <meta name="twitter:image:alt" content="Four puzzle games. One home.">
 
     <script>
         (function () {
-            let stored = null;
-            try {
-                stored = localStorage.getItem('portfolio-theme');
-            } catch (error) {}
-            const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-            const theme = stored === 'light' || stored === 'dark'
-                ? stored
-                : prefersDark ? 'dark' : 'light';
+            var stored = null;
+            try { stored = localStorage.getItem('cognify-theme'); } catch (error) {}
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
             document.documentElement.setAttribute('data-theme', theme);
-            /* Keep #f4f4f2 / #000000 equal to --bg-page in style.css. */
-            document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'light' ? '#f4f4f2' : '#000000');
-            try {
-                if (sessionStorage.getItem('portfolio-page-motion') === '1') {
-                    document.documentElement.classList.add('is-page-entering');
-                    sessionStorage.removeItem('portfolio-page-motion');
-                }
-            } catch (error) {}
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f5f7' : '#000000');
         }());
     </script>
-    <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="/cognify/cognify.css">
 </head>
 
-<body class="project-page projects-hub cognify-page">
-    <nav id="navbar" aria-label="Primary">
-        <div class="nav-content">
-            <a id="nav-logo" class="logo" href="/">HG :)</a>
-            <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <div id="nav-links" class="nav-links">
-                <a href="/#home">Home</a>
-                <a href="/#about">About</a>
-                <a href="/#projects">Projects</a>
-                <a href="/#timeline">Timeline</a>
-            </div>
-        </div>
-    </nav>
+<body class="cognify-page cognify-landing">
+    <div class="cognify-shell">
+        <header class="cognify-top">
+            <a class="cognify-top-brand" href="/cognify/" aria-current="page">
+                <img src="/cognify/media/icon.webp" width="32" height="32" alt="">
+                Cognify
+            </a>
+            <nav class="cognify-top-nav" aria-label="Cognify">
+                <a href="/cognify/privacy/">Privacy</a>
+                <a href="/cognify/terms/">Terms</a>
+                <a href="/cognify/delete-account/">Delete account</a>
+                <button type="button" id="cognify-theme-toggle" class="cognify-theme-toggle" aria-label="Switch theme">Theme</button>
+            </nav>
+        </header>
 
-    <main>
-        <section class="section project-introduction">
-            <a class="back-button" href="/">Home</a>
-            <h1 class="cognify-brand">
-                <img class="cognify-icon" src="/cognify/media/icon.webp" width="192" height="192" alt="">
-                <svg class="cognify-wordmark" xmlns="http://www.w3.org/2000/svg" viewBox="36 64 1084 384" role="img" aria-label="Cognify">
-                    <defs>
-                        <mask id="cognify-hero-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="1158" height="522">
-                            <rect x="0" y="0" width="1158" height="522" fill="#ffffff"/>
-                            <circle cx="216" cy="230" r="72" fill="#000000"/>
-                            <path d="M192 258H268L392 314L332 400L192 320Z" fill="#000000"/>
-                            <path d="M192 258H270V420H192Z" fill="#000000"/>
-                        </mask>
-                    </defs>
-                    <g transform="translate(10, 26)">
-                        <g fill="none" stroke="currentColor" stroke-linecap="butt" mask="url(#cognify-hero-cutout)">
-                            <path d="M 197.652 410.045 A 181.5 181.5 0 1 1 382.457 303.366" stroke-width="8" opacity="0.10"/>
-                            <path d="M 199.792 389.679 A 161 161 0 1 1 363.744 294.963" stroke-width="15" opacity="0.36"/>
-                            <path d="M 205.356 336.748 A 107.75 107.75 0 1 1 315.038 273.733" stroke-width="72"/>
+        <main>
+            <section class="cognify-stage" aria-label="Introduction">
+                <p class="cognify-draft cognify-reveal">Draft. Preview only. Effective date: To be set before release.</p>
+                <h1 class="cognify-brand cognify-reveal">
+                    <img class="cognify-icon" src="/cognify/media/icon.webp" width="192" height="192" alt="">
+                    <svg class="cognify-wordmark" xmlns="http://www.w3.org/2000/svg" viewBox="36 64 1084 384" role="img" aria-label="Cognify">
+                        <defs>
+                            <mask id="cognify-hero-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="1158" height="522">
+                                <rect x="0" y="0" width="1158" height="522" fill="#ffffff"/>
+                                <rect x="250" y="168" width="200" height="124" fill="#000000"/>
+                            </mask>
+                        </defs>
+                        <g transform="translate(10, 26)">
+                            <g fill="none" stroke="currentColor" stroke-linecap="butt" mask="url(#cognify-hero-cutout)">
+                                <circle cx="216" cy="230" r="181.5" stroke-width="8" opacity="0.10"/>
+                                <circle cx="216" cy="230" r="161" stroke-width="15" opacity="0.36"/>
+                                <circle cx="216" cy="230" r="107.75" stroke-width="72"/>
+                            </g>
                         </g>
-                    </g>
-                    <text x="411" y="316" fill="currentColor" font-family="Inter, SF Pro Display, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="224" font-weight="600" letter-spacing="-5">ognify</text>
-                </svg>
-            </h1>
-            <p class="project-summary">Four brain games in one Android app: Sudoku, Mastermind, Memorify (memory match), and Battleship (against the app or two players on one device).</p>
-            <p class="project-summary">Players aged 13 and over can play as a guest or sign in to sync progress in the cloud. Earn XP, climb Pursuit leagues, complete missions and achievements, and spend virtual Cognits on visual styles. Cognify is a game and does not measure or claim to improve health or cognition.</p>
-            <!-- replace span with Google Play Store link once live -->
-            <p><span class="cognify-store">Coming soon on Google Play</span></p>
-            <p class="cognify-note">Closed testing comes first. A public listing is planned around mid-January 2027.</p>
-            <div class="node-links-bar">
-                <a class="btn btn-outline btn-tiny" href="/cognify/privacy/">Privacy policy</a>
-                <a class="btn btn-outline btn-tiny" href="/cognify/terms/">Terms of use</a>
-                <a class="btn btn-outline btn-tiny" href="/cognify/delete-account/">Delete account</a>
-            </div>
-        </section>
+                        <text x="411" y="316" fill="currentColor" font-family="Avenir Next, Segoe UI, Helvetica Neue, Helvetica, sans-serif" font-size="224" font-weight="600" letter-spacing="-5">ognify</text>
+                    </svg>
+                </h1>
+                <p class="cognify-display cognify-reveal">Curated puzzles.<br>Quiet focus.</p>
+                <p class="cognify-lede cognify-reveal">Four carefully made puzzle games in one Android app. Cognify is a game and does not measure or claim to improve health or cognition.</p>
+                <p class="cognify-reveal"><span class="cognify-store">Coming soon on Google Play</span></p>
+                <p class="cognify-note cognify-reveal">Closed testing first. Public listing planned around mid-January 2027.</p>
+            </section>
 
-        <section class="section project-writeup-section" aria-labelledby="cognify-features-title">
-            <div class="project-writeup">
-                <h2 id="cognify-features-title">Features</h2>
-            </div>
-            <ul class="cognify-features">
-                <li><strong>Four games</strong><span>Sudoku, Mastermind, Memorify, and Battleship (solo or local two player).</span></li>
-                <li><strong>Levels and XP</strong><span>Play across difficulty tiers to earn XP and level up.</span></li>
-                <li><strong>Pursuit leagues</strong><span>Track mastery and climb through ranked tiers.</span></li>
-                <li><strong>Missions and achievements</strong><span>Short daily goals alongside long-term milestones.</span></li>
-                <li><strong>Cognits and shop</strong><span>Earn virtual Cognits through play and unlock items in the shop.</span></li>
-                <li><strong>Visual styles</strong><span>Violet by default, with gold, sapphire, emerald, cosmic, and more.</span></li>
-                <li><strong>Saved progress</strong><span>Resume unfinished boards and review play history.</span></li>
-                <li><strong>Guest or account</strong><span>Play right away as a guest, or link an email account for cloud sync (aged 13 and over).</span></li>
-            </ul>
-        </section>
+            <section class="cognify-stage cognify-stage--tight cognify-stage--band" aria-labelledby="cognify-puzzles-title">
+                <p class="cognify-kicker cognify-reveal">The collection</p>
+                <h2 id="cognify-puzzles-title" class="cognify-title cognify-reveal">Four puzzles. One home.</h2>
+                <p class="cognify-lede cognify-reveal">Sudoku, Mastermind, Memorify, and Battleship, each tuned for clear rules and a calm pace.</p>
+                <ul class="cognify-game-line cognify-reveal">
+                    <li>Sudoku</li>
+                    <li>Mastermind</li>
+                    <li>Memorify</li>
+                    <li>Battleship</li>
+                </ul>
+                <figure class="cognify-hero-shot cognify-reveal">
+                    <img src="/cognify/media/01-home-mosaic.webp" width="540" height="1170" alt="Cognify home screen with Sudoku, level, missions, achievements, and settings" loading="lazy" decoding="async">
+                </figure>
+            </section>
 
-        <section class="section project-demos" aria-labelledby="cognify-screens-title">
-            <div class="project-writeup">
-                <h2 id="cognify-screens-title">Screens</h2>
-            </div>
-            <ul class="cognify-shots">
-                <li>
-                    <figure>
-                        <img src="/cognify/media/01-home-mosaic.webp" width="540" height="1170" alt="Cognify home screen showing Sudoku, level, missions, achievements, and settings" loading="lazy" decoding="async">
-                        <figcaption>Four brain games. One home.</figcaption>
-                    </figure>
-                </li>
-                <li>
-                    <figure>
-                        <img src="/cognify/media/02-sudoku-mid.webp" width="540" height="1170" alt="Sudoku board in progress with error counter and timer" loading="lazy" decoding="async">
-                        <figcaption>Deduce. Don't guess.</figcaption>
-                    </figure>
-                </li>
-                <li>
-                    <figure>
-                        <img src="/cognify/media/03-mastermind-mid.webp" width="540" height="1170" alt="Mastermind guesses showing exact and misplaced peg counts" loading="lazy" decoding="async">
-                        <figcaption>Crack the code.</figcaption>
-                    </figure>
-                </li>
-                <li>
-                    <figure>
-                        <img src="/cognify/media/04-memorify-mid.webp" width="540" height="1170" alt="Memorify card grid with one card revealed" loading="lazy" decoding="async">
-                        <figcaption>Find the pairs. Climb the ladder.</figcaption>
-                    </figure>
-                </li>
-                <li>
-                    <figure>
-                        <img src="/cognify/media/05-battleship-aim.webp" width="540" height="1170" alt="One-player Battleship grid during ship placement" loading="lazy" decoding="async">
-                        <figcaption>Hunt. Fire. Sink.</figcaption>
-                    </figure>
-                </li>
-            </ul>
-        </section>
+            <section class="cognify-stage cognify-stage--tight" aria-labelledby="cognify-play-title">
+                <p class="cognify-kicker cognify-reveal">How it plays</p>
+                <h2 id="cognify-play-title" class="cognify-title cognify-reveal">Deduce. Crack. Match. Sink.</h2>
+                <p class="cognify-lede cognify-reveal">Short sessions or long runs. Solo boards, local two-player Battleship, and difficulty that grows with you.</p>
+                <div class="cognify-shot-pair cognify-reveal">
+                    <img src="/cognify/media/02-sudoku-mid.webp" width="540" height="1170" alt="Sudoku board in progress with error counter and timer" loading="lazy" decoding="async">
+                    <img src="/cognify/media/03-mastermind-mid.webp" width="540" height="1170" alt="Mastermind guesses showing exact and misplaced peg counts" loading="lazy" decoding="async">
+                </div>
+            </section>
 
-        <footer class="section project-footer">
-            <div class="node-links-bar">
-                <a class="btn btn-outline btn-tiny" href="/cognify/privacy/">Privacy policy</a>
-                <a class="btn btn-outline btn-tiny" href="/cognify/terms/">Terms of use</a>
-                <a class="btn btn-outline btn-tiny" href="/cognify/delete-account/">Delete account</a>
-            </div>
-            <a class="back-button" href="/">Home</a>
-        </footer>
-    </main>
+            <section class="cognify-stage cognify-stage--tight cognify-stage--band" aria-labelledby="cognify-progress-title">
+                <p class="cognify-kicker cognify-reveal">Progress</p>
+                <h2 id="cognify-progress-title" class="cognify-title cognify-reveal">Earn XP. Climb Pursuit.</h2>
+                <p class="cognify-lede cognify-reveal">Missions, achievements, and ranked leagues keep a quiet sense of momentum. Players aged 13 and over can play as a guest or sign in to sync in the cloud.</p>
+                <div class="cognify-shot-pair cognify-reveal">
+                    <img src="/cognify/media/04-memorify-mid.webp" width="540" height="1170" alt="Memorify card grid with one card revealed" loading="lazy" decoding="async">
+                    <img src="/cognify/media/05-battleship-aim.webp" width="540" height="1170" alt="One-player Battleship grid during ship placement" loading="lazy" decoding="async">
+                </div>
+            </section>
 
-    <script src="/scripts/lenis.min.js" defer></script>
-    <script src="/scripts/responsive-images.js" defer></script>
-    <script src="/scripts/main.js" defer></script>
+            <section class="cognify-stage cognify-stage--tight" aria-labelledby="cognify-cognits-title">
+                <p class="cognify-kicker cognify-reveal">Style</p>
+                <h2 id="cognify-cognits-title" class="cognify-title cognify-reveal">Cognits for looks, not cash.</h2>
+                <p class="cognify-lede cognify-reveal">Earn virtual Cognits through play and unlock visual styles. Cognits have no real-world money value.</p>
+            </section>
+
+            <section class="cognify-stage cognify-stage--tight cognify-stage--band" aria-labelledby="cognify-screens-title">
+                <p class="cognify-kicker cognify-reveal">Screens</p>
+                <h2 id="cognify-screens-title" class="cognify-title cognify-reveal">A closer look.</h2>
+                <p class="cognify-lede cognify-reveal">Slots for fresh purple-theme light and dark captures. Current previews stay until those land.</p>
+                <ul class="cognify-shots">
+                    <li class="cognify-reveal">
+                        <figure>
+                            <img src="/cognify/media/01-home-mosaic.webp" width="540" height="1170" alt="Cognify home screen" loading="lazy" decoding="async">
+                            <figcaption>Home</figcaption>
+                        </figure>
+                    </li>
+                    <li class="cognify-reveal">
+                        <figure>
+                            <img src="/cognify/media/02-sudoku-mid.webp" width="540" height="1170" alt="Sudoku in progress" loading="lazy" decoding="async">
+                            <figcaption>Sudoku</figcaption>
+                        </figure>
+                    </li>
+                    <li class="cognify-reveal">
+                        <figure>
+                            <img src="/cognify/media/03-mastermind-mid.webp" width="540" height="1170" alt="Mastermind in progress" loading="lazy" decoding="async">
+                            <figcaption>Mastermind</figcaption>
+                        </figure>
+                    </li>
+                    <li class="cognify-reveal">
+                        <figure>
+                            <img src="/cognify/media/04-memorify-mid.webp" width="540" height="1170" alt="Memorify in progress" loading="lazy" decoding="async">
+                            <figcaption>Memorify</figcaption>
+                        </figure>
+                    </li>
+                    <li class="cognify-reveal">
+                        <figure>
+                            <img src="/cognify/media/05-battleship-aim.webp" width="540" height="1170" alt="Battleship placement" loading="lazy" decoding="async">
+                            <figcaption>Battleship</figcaption>
+                        </figure>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="cognify-stage cognify-stage--tight" aria-labelledby="cognify-soon-title">
+                <h2 id="cognify-soon-title" class="cognify-title cognify-reveal">Coming soon on Google Play.</h2>
+                <p class="cognify-lede cognify-reveal">Built by Hitesh Goyal. Questions: <a href="mailto:support.cognify@gmail.com">support.cognify@gmail.com</a>.</p>
+                <p class="cognify-reveal"><span class="cognify-store">Coming soon on Google Play</span></p>
+                <div class="cognify-links cognify-reveal">
+                    <a href="/cognify/privacy/">Privacy policy</a>
+                    <a href="/cognify/terms/">Terms of use</a>
+                    <a href="/cognify/delete-account/">Delete account</a>
+                </div>
+            </section>
+
+            <footer class="cognify-footer">
+                <p class="cognify-note">Draft pages. Effective date: To be set before release.</p>
+            </footer>
+        </main>
+    </div>
+    <script src="/cognify/cognify.js" defer></script>
 </body>
 
 </html>

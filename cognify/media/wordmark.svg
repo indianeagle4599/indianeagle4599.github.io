@@ -1,18 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1158 522" role="img" aria-label="Cognify wordmark">
+  <!-- Straight-C: full rings with a rectangular right-side notch (horizontal top/bottom). App icon keeps its diagonal cut. -->
   <defs>
     <mask id="cognify-straight-c-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="1158" height="522">
       <rect x="0" y="0" width="1158" height="522" fill="#ffffff"/>
-      <circle cx="216" cy="230" r="72" fill="#000000"/>
-      <path d="M192 258H268L392 314L332 400L192 320Z" fill="#000000"/>
-      <path d="M192 258H270V420H192Z" fill="#000000"/>
+      <rect x="250" y="168" width="200" height="124" fill="#000000"/>
     </mask>
   </defs>
   <g transform="translate(10, 26)">
     <g fill="none" stroke="#8578D8" stroke-linecap="butt" mask="url(#cognify-straight-c-cutout)">
-      <path d="M 197.652 410.045 A 181.5 181.5 0 1 1 382.457 303.366" stroke-width="8" opacity="0.10"/>
-      <path d="M 199.792 389.679 A 161 161 0 1 1 363.744 294.963" stroke-width="15" opacity="0.36"/>
-      <path d="M 205.356 336.748 A 107.75 107.75 0 1 1 315.038 273.733" stroke-width="72"/>
+      <circle cx="216" cy="230" r="181.5" stroke-width="8" opacity="0.10"/>
+      <circle cx="216" cy="230" r="161" stroke-width="15" opacity="0.36"/>
+      <circle cx="216" cy="230" r="107.75" stroke-width="72"/>
     </g>
   </g>
-  <text x="411" y="316" fill="#8578D8" font-family="Inter, SF Pro Display, Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="224" font-weight="600" letter-spacing="-5">ognify</text>
+  <text x="411" y="316" fill="#8578D8" font-family="Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="224" font-weight="600" letter-spacing="-5">ognify</text>
 </svg>
