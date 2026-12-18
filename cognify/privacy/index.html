@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cognify privacy policy</title>
+    <meta name="description" content="Privacy policy for Cognify, an Android curated puzzle games app.">
+    <meta name="author" content="Hitesh Goyal">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#000000">
+    <link rel="canonical" href="https://hiteshgoyal.me/cognify/privacy/">
+
+    <link rel="icon" type="image/webp" href="/cognify/media/icon.webp">
+    <link rel="apple-touch-icon" href="/cognify/media/icon.webp">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cognify">
+    <meta property="og:title" content="Cognify privacy policy">
+    <meta property="og:description" content="Privacy policy for Cognify, an Android curated puzzle games app.">
+    <meta property="og:url" content="https://hiteshgoyal.me/cognify/privacy/">
+
+    <script>
+        (function () {
+            var stored = null;
+            try { stored = localStorage.getItem('cognify-theme'); } catch (error) {}
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f5f7' : '#000000');
+        }());
+    </script>
+    <link rel="stylesheet" href="/cognify/cognify.css">
+</head>
+
+<body class="cognify-page">
+    <div class="cognify-shell">
+        <header class="cognify-top">
+            <a class="cognify-top-brand" href="/cognify/">
+                <img src="/cognify/media/icon.webp" width="36" height="36" alt="">
+                Cognify
+            </a>
+            <nav class="cognify-top-nav" aria-label="Cognify">
+                <a href="/cognify/privacy/" aria-current="page">Privacy</a>
+                <a href="/cognify/terms/">Terms</a>
+                <a href="/cognify/delete-account/">Delete account</a>
+                <button type="button" id="cognify-theme-toggle" class="cognify-theme-toggle" aria-label="Switch theme">Theme</button>
+            </nav>
+        </header>
+
+        <main class="cognify-main">
+            <section class="cognify-section">
+                <p class="cognify-draft">Draft. This is not the published policy.</p>
+                <h1>Cognify privacy policy</h1>
+                <p class="cognify-meta">Effective date: To be set before release. App: Cognify (Android, package com.hiteshg.cognify). Developer: Hitesh Goyal (individual developer).</p>
+                <div class="cognify-writeup">
+                <h2>Overview</h2>
+                <p>Cognify is an Android curated puzzle games app with Sudoku, Mastermind, Memorify (memory match), and Battleship (against the app or two players on one device). Everyone can play. On first launch, onboarding requires a full date of birth so Cognify can apply age-appropriate features and settings. No ads are shown until a birthday is entered.</p>
+                <p>Players at or above the applicable digital consent age in their region can play with a cloud guest account or sign in with email and password through Firebase Authentication. Google sign-in may be offered as an optional sign-in method. Apple sign-in is not in the first version. Players below that age, and players whose age is unknown, play locally on the device without an account or cloud sync. Today the app treats under 13 as the local-only line; regional digital consent ages can differ (for example, 18 in India, 16 in parts of the EEA and UK, and 13 in the US and much of the rest of the world).</p>
+
+                <h2>Information we process</h2>
+                <p><strong>Account and cloud saves (eligible ages).</strong> When you use an email account or cloud guest account, Cognify stores:</p>
+                <ul>
+                    <li>Your email address, account ID, and password held by Firebase Authentication. Passwords are never saved in game saves or usage reports.</li>
+                    <li>For cloud guests, a generated guest ID, a non-routable system email address, and a six-word recovery code used as the guest password until you change it. No device ID is collected to create or restore a guest.</li>
+                    <li>Profile, preferences, player name, avatar, tutorial state, reminder preferences, resumable game boards, and key backups.</li>
+                    <li>XP, levels, trophies, missions, inventory, virtual Cognits reward and spend receipts, and economy history. No payment card is collected.</li>
+                    <li>Dated plays and results, issued and solved puzzle history, and progress history (resource activity, firsts, personal bests, rank progression, and daily records).</li>
+                </ul>
+                <p>Some saved fields use app-level encryption. This protects stored fields but is not end-to-end encryption and does not make the account anonymous.</p>
+                <p><strong>Date of birth and generation label.</strong> Onboarding requires a full date of birth. For eligible cloud players, the full date of birth and a generation label are stored on the account in Cloud Firestore. For local-only players below the applicable digital consent age, the date of birth and generation label stay on the device only. We use the date of birth for the birthday present and celebration, age-appropriate features, and later tailored local notifications.</p>
+                <p><strong>Usage and crash reports.</strong> When analytics and Crashlytics are enabled for your age and region (see Children and parents below), Google Analytics for Firebase and Crashlytics receive usage events, screen navigation, errors, crash logs, and device performance data with a stable scrambled account ID. Analytics receive only the generation label or a broad age range, never the date of birth. That account ID is not your email, but it is pseudonymous, not anonymous.</p>
+                <p><strong>Advertising.</strong> No ads are shown until a birthday is entered. Google Mobile Ads (AdMob) can receive an IP-derived approximate location, ad interactions, ad SDK diagnostics, and an eligible advertising identifier when personalised ads are allowed for your age and region. Cognify does not request precise GPS. Whether ads are personalised or non-personalised depends on your age, device region, and consent settings, as described under Children and parents.</p>
+                <p><strong>Updates, remote settings, and reminders.</strong> Expo Updates checks can send build and install metadata plus your IP address. Firebase Remote Config can read a remote switch that disables usage and crash reporting. Both are separate from the Usage and diagnostics setting. Reminders are local device notifications.</p>
+                <p><strong>Not collected.</strong> Cognify does not collect contacts, precise GPS, camera, microphone, photos, health data, or payment cards. Game scores are game activity, not medical measurements.</p>
+
+                <h2>How we use data and improve Cognify</h2>
+                <p>We use account, gameplay, date of birth, and eligible usage data to sign you in, save and restore progress, deliver birthday presents and celebrations, apply age-appropriate features, keep virtual rewards accurate, prevent fraud, fix crashes, balance puzzles, and improve features. Update checks fetch compatible builds.</p>
+                <p>For eligible players, we may use gameplay and account activity to personalise the in-app experience (such as missions, recommendations, or in-app offers). Where personalised ads are allowed for your age and region, AdMob may also use advertising identifiers and related data for personalised ads, subject to Google UMP consent and the in-app Personalised ads switch described below.</p>
+                <p><strong>Aggregated and anonymised insights.</strong> We may combine and irreversibly anonymise gameplay, usage, and performance data across many players so that it can no longer identify you or your device. We may use, publish, or share these aggregated, anonymised insights for research, product improvement, reporting, or commercial analysis. This never involves selling children's personal data or tracking children across apps.</p>
+
+                <h2>Sharing and sale of personal data</h2>
+                <p>Cognify does not sell your personal data. We share personal data only with the service providers and advertising partners listed below, when required by law, or as part of a business transfer (such as a merger or sale of the app) with notice to you.</p>
+                <p>If we ever introduce a feature that shares personal data with third parties for a new purpose, we will update this policy first and ask for your separate consent where required by law. We will never sell or share children's personal data for targeted advertising.</p>
+
+                <h2>Service providers and partners</h2>
+                <p>These services process data for the purposes described above under their own privacy terms:</p>
+                <ul>
+                    <li>Firebase Authentication and Cloud Firestore, for sign-in and cloud saves for eligible ages. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+                    <li>Google Analytics for Firebase, Crashlytics, and Firebase Remote Config, for permitted reporting and remote reporting controls. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+                    <li>Google Mobile Ads (AdMob), for between-game interstitials and optional rewarded ads. <a href="https://policies.google.com/privacy">Google privacy policy</a> and <a href="https://support.google.com/admob/answer/6128543">AdMob and privacy</a>.</li>
+                    <li>Expo Updates, for compatible build checks. <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">Expo update disclosures</a>.</li>
+                </ul>
+                <p>These web pages are hosted on GitHub Pages.</p>
+
+                <h2>Children and parents</h2>
+                <p>Age rules differ by region. Under US law (COPPA), a child is under 13. In the EU, the age for digital consent ranges from 13 to 16 by country. In India (DPDP Act) and under UK children's design rules, protections apply to anyone under 18. Cognify does not knowingly collect personal data from children where verifiable parental consent is required by law without that consent.</p>
+                <p>Ads, analytics, and Crashlytics follow your age and device region. Players below the applicable digital consent age in their region (today treated as under 13 in the app, and subject to regional rules such as 18 in India, 16 in parts of the EEA and UK, and 13 in the US and much of the rest of the world) use a local-only path:</p>
+                <ul>
+                    <li><strong>Below the applicable digital consent age, or unknown age:</strong> game progress, date of birth, and generation label stay on the device only, with no account or cloud sync. Analytics and Crashlytics are off and cannot be enabled in Settings. Rewarded ads and Watch Ad shop offers are hidden. Between-game ads, when shown after a birthday is entered, use child-directed, non-personalised treatment with Google's G (general audiences) content rating and no advertising identifier sent.</li>
+                    <li><strong>Ages 13 to 17 in India, or when the device region cannot be determined:</strong> ads are non-personalised only. Analytics and Crashlytics stay off.</li>
+                    <li><strong>Ages 13 to 17 outside India:</strong> personalised ads may be shown where allowed by local consent rules (Google UMP in the EEA, UK, Switzerland, and applicable US states). Outside UMP-required regions, Settings includes a Personalised ads switch that defaults to on. Analytics and Crashlytics are enabled, and you can turn them off with the Usage and diagnostics setting in Settings.</li>
+                    <li><strong>Ages 18 and over:</strong> personalised ads may be shown where allowed by local consent rules (Google UMP in the EEA, UK, Switzerland, and applicable US states). Outside UMP-required regions, Settings includes a Personalised ads switch that defaults to on. Analytics and Crashlytics are enabled, and you can turn them off with the Usage and diagnostics setting in Settings.</li>
+                    <li><strong>If a signed-in player is below the local-only age:</strong> if a signed-in user turns out to be below the applicable local-only age, their progress is moved to the device and their cloud account is deleted.</li>
+                    <li><strong>Ad safety:</strong> child-directed ads use Google's G (general audiences) content rating. Non-personalised ads can still send basic technical data such as IP address. Google UMP consent prompts and Settings privacy options are not parental age verification.</li>
+                </ul>
+                <p>If a cloud account exists, parents can ask to view, correct, or delete a child's data using the contact section below or the <a href="/cognify/delete-account/">account deletion page</a>.</p>
+
+                <h2>Your choices</h2>
+                <ul>
+                    <li><strong>Guest or account:</strong> eligible players can play with a cloud guest account or sign in with email and password (or Google where offered). Players below the applicable digital consent age play locally on the device.</li>
+                    <li><strong>Usage and diagnostics:</strong> where analytics and Crashlytics are enabled for your age and region, you can turn them off in Settings. Turning them off does not erase reports already received and does not stop saves, ads, update checks, or vendor-level diagnostics.</li>
+                    <li><strong>Ad choices:</strong> in the EEA, the UK, Switzerland, and applicable US states, update your ad choices through Google UMP and the privacy options entry in Settings. Outside those regions, where personalised ads are allowed for your age, use the Personalised ads switch in Settings (default on). Mute Ads only mutes ad sound.</li>
+                    <li><strong>Reminders:</strong> Android notification settings control local reminders.</li>
+                    <li><strong>Delete account:</strong> delete your account directly in the app under Settings &gt; Delete account, or use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSd6I6uEnByJTUiGW9IBjQYY_BHrSamDRv4sPmiVQl59DQ41GQ/viewform">web request form</a> on the <a href="/cognify/delete-account/">Delete account</a> page if you no longer have the app. The form asks for the account email or guest ID, plus an optional reason. Resetting gameplay does not delete your account.</li>
+                </ul>
+
+                <h2>Guest backup, retention, and security</h2>
+                <p>Eligible players who are online receive a cloud guest account with a recovery card showing their guest ID and six-word recovery code. Linking and verifying a real email keeps the same progress. Guest progress is never merged into another account that already has progress; if both sides have progress, you choose whether to keep the account progress or replace it with the guest progress (which retires the guest login).</p>
+                <p>We keep account and cloud save data while your account exists, and delete it when you delete your account or when the account expires, unless we must keep a limited record to comply with the law:</p>
+                <ul>
+                    <li><strong>Detailed progress history:</strong> kept for a 90-day detail window while the account exists. Summary totals and certain reward records may stay longer until the account is deleted.</li>
+                    <li><strong>Inactive cloud guests:</strong> inactive cloud guest accounts may expire or be deleted after 365 days of inactivity. Each login or online open resets the 365-day window.</li>
+                    <li><strong>Third-party logs:</strong> usage events, crash logs, and ad records already received by Google Analytics for Firebase, Crashlytics, and AdMob are kept under Google's retention settings and policies.</li>
+                    <li><strong>Web deletion records and backups:</strong> if you submit a web deletion request, we keep a minimal record only as long as needed to complete it and meet legal duties. If backups exist, deleted data is removed as backups cycle out.</li>
+                </ul>
+                <p>Data sent between Cognify and its services is encrypted in transit over HTTPS. This is transport encryption, not end-to-end encryption.</p>
+
+                <h2>Regional rights and international processing</h2>
+                <p>Depending on where you live, you may have the right to access, correct, or delete your personal data, withdraw consent, or raise a complaint with a data protection authority. Write to <a href="mailto:support.cognify@gmail.com">support.cognify@gmail.com</a> to make a request.</p>
+                <p>Cognify is planned for India first, then the EU and UK (with Switzerland included in European ad controls), then the US. Using Cognify in a region does not mean data is stored only inside that country.</p>
+
+                <h2>Changes and contact</h2>
+                <p>If our data practices or service providers change in a material way, we will update this page and its date. Where a change requires new consent, we will ask before using data for that new purpose.</p>
+                <p>Developer: Hitesh Goyal (individual developer). Contact: <a href="mailto:support.cognify@gmail.com">support.cognify@gmail.com</a>.</p>
+                <p>Related: <a href="/cognify/">Cognify</a>, <a href="/cognify/terms/">Terms of use</a>, and <a href="/cognify/delete-account/">Delete account</a>.</p>
+            </div>
+            </section>
+
+            <footer class="cognify-footer">
+                <div class="cognify-links">
+                    <a href="/cognify/">Cognify</a>
+                    <a href="/cognify/terms/">Terms of use</a>
+                    <a href="/cognify/delete-account/">Delete account</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <script src="/cognify/cognify.js" defer></script>
+</body>
+
+</html>

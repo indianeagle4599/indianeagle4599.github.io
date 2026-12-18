@@ -1,0 +1,499 @@
+/* Cognify standalone. Landing (Apple-style sequential) + legal prose pages. */
+
+:root {
+    --bg-page: #000000;
+    --bg-elevated: #0c0c0e;
+    --bg-surface: #16161a;
+    --bg-interactive: #1c1c22;
+    --text-main: #f5f5f7;
+    --text-muted: #a1a1a6;
+    --border: color-mix(in srgb, var(--text-main) 14%, transparent);
+    --border-strong: color-mix(in srgb, var(--text-main) 24%, transparent);
+    --shadow-quiet: 0 1px 2px color-mix(in srgb, #000000 40%, transparent);
+    --cognify-mark: #8578D8;
+    --cognify-accent: #6e63d4;
+    --cognify-accent-text: #b4acff;
+    --cognify-on-accent: #ffffff;
+    --cognify-ink: #070812;
+    --cognify-shot-bg: #121216;
+    --cognify-draft-bg: color-mix(in srgb, #8578D8 16%, var(--bg-surface));
+    --cognify-draft-border: color-mix(in srgb, #A29CFF 40%, var(--border));
+    --cognify-icon-border: color-mix(in srgb, #A29CFF 28%, var(--border));
+    --cognify-radius: 14px;
+    --cognify-pad: clamp(1.25rem, 4vw, 2.5rem);
+    --cognify-max: 68rem;
+    --cognify-prose: 38rem;
+    --cognify-display: clamp(2.5rem, 7vw, 4.5rem);
+    --cognify-title: clamp(1.75rem, 4vw, 2.75rem);
+    --touch: 44px;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+    --bg-page: #f5f5f7;
+    --bg-elevated: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-interactive: #ffffff;
+    --text-main: #1d1d1f;
+    --text-muted: #6e6e73;
+    --border: color-mix(in srgb, var(--text-main) 10%, transparent);
+    --border-strong: color-mix(in srgb, var(--text-main) 16%, transparent);
+    --shadow-quiet: 0 1px 2px color-mix(in srgb, var(--text-main) 6%, transparent);
+    --cognify-accent: #5247B8;
+    --cognify-accent-text: #5247B8;
+    --cognify-shot-bg: #ececf0;
+    --cognify-draft-bg: color-mix(in srgb, #5247B8 8%, var(--bg-surface));
+    --cognify-draft-border: color-mix(in srgb, #5247B8 28%, var(--border));
+    --cognify-icon-border: color-mix(in srgb, #5247B8 20%, var(--border));
+    color-scheme: light;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+body.cognify-page {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg-page);
+    color: var(--text-main);
+    font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+}
+
+body.cognify-page a { color: var(--cognify-accent-text); }
+body.cognify-page a:hover,
+body.cognify-page a:focus-visible { opacity: 0.88; }
+
+.cognify-shell {
+    width: min(var(--cognify-max), 100%);
+    margin: 0 auto;
+    padding: 0 var(--cognify-pad) 4rem;
+}
+
+/* Top bar */
+.cognify-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0.85rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: color-mix(in srgb, var(--bg-page) 86%, transparent);
+    backdrop-filter: saturate(1.2) blur(14px);
+    -webkit-backdrop-filter: saturate(1.2) blur(14px);
+}
+
+.cognify-top-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.02rem;
+    letter-spacing: -0.02em;
+}
+
+.cognify-top-brand:hover,
+.cognify-top-brand:focus-visible {
+    opacity: 1;
+    color: var(--cognify-accent-text);
+}
+
+.cognify-top-brand img {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--cognify-icon-border);
+    background: var(--cognify-ink);
+}
+
+.cognify-top-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+.cognify-top-nav a,
+.cognify-theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    padding: 5px 11px;
+    border: 1px solid transparent;
+    border-radius: 980px;
+    background: transparent;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 500;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+.cognify-top-nav a[aria-current="page"],
+.cognify-top-nav a:hover,
+.cognify-top-nav a:focus-visible,
+.cognify-theme-toggle:hover,
+.cognify-theme-toggle:focus-visible {
+    opacity: 1;
+    color: var(--text-main);
+    background: color-mix(in srgb, var(--text-main) 6%, transparent);
+}
+
+.cognify-theme-toggle {
+    border-color: var(--border);
+    min-width: 34px;
+    padding-inline: 10px;
+}
+
+/* Landing sequential story */
+.cognify-landing .cognify-stage {
+    min-height: min(92vh, 56rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: clamp(3rem, 10vh, 6rem) 0;
+    gap: 1rem;
+}
+
+.cognify-landing .cognify-stage--tight {
+    min-height: auto;
+    padding: clamp(3.5rem, 9vh, 5.5rem) 0;
+}
+
+.cognify-landing .cognify-stage--band {
+    background: var(--bg-elevated);
+    border-radius: 28px;
+    padding-inline: clamp(1rem, 3vw, 2rem);
+    margin: 0.5rem 0;
+}
+
+.cognify-draft {
+    margin: 0 auto 0.5rem;
+    padding: 8px 14px;
+    max-width: 36rem;
+    border: 1px solid var(--cognify-draft-border);
+    border-radius: 980px;
+    background: var(--cognify-draft-bg);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+.cognify-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 0.4rem 0 0.6rem;
+}
+
+.cognify-icon {
+    width: 76px;
+    height: 76px;
+    border-radius: 18px;
+    border: 1px solid var(--cognify-icon-border);
+    flex: 0 0 auto;
+    background: var(--cognify-ink);
+    box-shadow: var(--shadow-quiet);
+}
+
+.cognify-wordmark {
+    display: block;
+    height: 76px;
+    width: auto;
+    max-width: min(240px, 58vw);
+    color: var(--cognify-accent-text);
+    flex: 0 1 auto;
+}
+
+.cognify-kicker {
+    margin: 0;
+    color: var(--cognify-accent-text);
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.cognify-display {
+    margin: 0;
+    max-width: 14ch;
+    font-size: var(--cognify-display);
+    font-weight: 650;
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+    color: var(--text-main);
+}
+
+.cognify-title {
+    margin: 0;
+    max-width: 18ch;
+    font-size: var(--cognify-title);
+    font-weight: 650;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+    color: var(--text-main);
+}
+
+.cognify-lede {
+    margin: 0;
+    max-width: 34rem;
+    color: var(--text-muted);
+    font-size: clamp(1.05rem, 2.2vw, 1.28rem);
+    line-height: 1.55;
+    letter-spacing: -0.015em;
+}
+
+.cognify-store {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--touch);
+    margin-top: 0.75rem;
+    padding: 12px 22px;
+    border-radius: 980px;
+    background: var(--cognify-accent);
+    color: var(--cognify-on-accent);
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: default;
+}
+
+.cognify-note {
+    margin: 0.35rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.cognify-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 1rem 0 0;
+}
+
+.cognify-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 8px 16px;
+    border: 1px solid var(--border-strong);
+    border-radius: 980px;
+    background: transparent;
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.cognify-links a:hover,
+.cognify-links a:focus-visible {
+    opacity: 1;
+    background: color-mix(in srgb, var(--text-main) 5%, transparent);
+}
+
+.cognify-game-line {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.55rem 1.25rem;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    color: var(--text-main);
+    font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+}
+
+.cognify-game-line li {
+    position: relative;
+}
+
+.cognify-game-line li:not(:last-child)::after {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 4px;
+    margin-left: 1.25rem;
+    border-radius: 50%;
+    background: var(--cognify-accent-text);
+    vertical-align: middle;
+    opacity: 0.7;
+}
+
+.cognify-hero-shot {
+    width: min(280px, 70vw);
+    margin: 1.25rem auto 0;
+}
+
+.cognify-hero-shot img,
+.cognify-shot-pair img,
+.cognify-shots img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: var(--cognify-shot-bg);
+    box-shadow: var(--shadow-quiet);
+}
+
+.cognify-shot-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    width: min(34rem, 100%);
+    margin: 1.4rem auto 0;
+}
+
+.cognify-shots {
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+}
+
+.cognify-shots figure {
+    width: min(180px, 40vw);
+    margin: 0;
+}
+
+.cognify-shots figcaption {
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    line-height: 1.4;
+}
+
+.cognify-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 700ms var(--ease), transform 700ms var(--ease);
+}
+
+.cognify-reveal.is-in {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cognify-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* Legal / prose pages */
+.cognify-main > .cognify-section {
+    width: min(var(--cognify-prose), 100%);
+    margin: 0 auto;
+    padding: 1.75rem 0 0.5rem;
+}
+
+.cognify-meta {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.65;
+    margin: 0 0 0.85rem;
+}
+
+.cognify-section h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.75rem, 4vw, 2.35rem);
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+}
+
+.cognify-writeup h2 {
+    font-size: 1.28rem;
+    margin: 1.75rem 0 0.65rem;
+    letter-spacing: -0.02em;
+}
+
+.cognify-writeup h3 {
+    font-size: 1.05rem;
+    margin: 1.2rem 0 0.45rem;
+}
+
+.cognify-writeup p,
+.cognify-writeup li {
+    color: var(--text-main);
+    line-height: 1.65;
+}
+
+.cognify-writeup p { margin: 0 0 0.9rem; }
+.cognify-writeup ul { margin: 0 0 0.9rem; padding-left: 1.2rem; }
+.cognify-writeup li { margin: 0 0 0.4rem; }
+.cognify-writeup a {
+    color: var(--cognify-accent-text);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.cognify-footer {
+    width: min(var(--cognify-prose), 100%);
+    margin: 2.5rem auto 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+}
+
+.cognify-landing .cognify-footer {
+    width: min(40rem, 100%);
+    text-align: center;
+    border-top: 0;
+    margin-top: 1rem;
+}
+
+@media (min-width: 1024px) {
+    .cognify-shots {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .cognify-shots figure { width: auto; }
+}
+
+@media (max-width: 700px) {
+    .cognify-top { flex-wrap: wrap; }
+    .cognify-top-nav { width: 100%; justify-content: flex-start; }
+    .cognify-brand { gap: 12px; }
+    .cognify-icon { width: 58px; height: 58px; border-radius: 14px; }
+    .cognify-wordmark { height: 58px; max-width: min(188px, 56vw); }
+    .cognify-shots {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+    .cognify-shots figure { width: auto; }
+    .cognify-landing .cognify-stage--band { border-radius: 20px; }
+}

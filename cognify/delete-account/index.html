@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Delete Cognify account</title>
+    <meta name="description" content="How to delete your Cognify account and cloud data.">
+    <meta name="author" content="Hitesh Goyal">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#000000">
+    <link rel="canonical" href="https://hiteshgoyal.me/cognify/delete-account/">
+
+    <link rel="icon" type="image/webp" href="/cognify/media/icon.webp">
+    <link rel="apple-touch-icon" href="/cognify/media/icon.webp">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cognify">
+    <meta property="og:title" content="Delete Cognify account">
+    <meta property="og:description" content="How to delete your Cognify account and cloud data.">
+    <meta property="og:url" content="https://hiteshgoyal.me/cognify/delete-account/">
+
+    <script>
+        (function () {
+            var stored = null;
+            try { stored = localStorage.getItem('cognify-theme'); } catch (error) {}
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f5f7' : '#000000');
+        }());
+    </script>
+    <link rel="stylesheet" href="/cognify/cognify.css">
+</head>
+
+<body class="cognify-page">
+    <div class="cognify-shell">
+        <header class="cognify-top">
+            <a class="cognify-top-brand" href="/cognify/">
+                <img src="/cognify/media/icon.webp" width="36" height="36" alt="">
+                Cognify
+            </a>
+            <nav class="cognify-top-nav" aria-label="Cognify">
+                <a href="/cognify/privacy/">Privacy</a>
+                <a href="/cognify/terms/">Terms</a>
+                <a href="/cognify/delete-account/" aria-current="page">Delete account</a>
+                <button type="button" id="cognify-theme-toggle" class="cognify-theme-toggle" aria-label="Switch theme">Theme</button>
+            </nav>
+        </header>
+
+        <main class="cognify-main">
+            <section class="cognify-section">
+                <p class="cognify-draft">Draft. This is not a live deletion form.</p>
+                <h1>Delete your Cognify account</h1>
+                <p class="cognify-meta">Effective date: To be set before release. App: Cognify (Android, package com.hiteshg.cognify). Developer: Hitesh Goyal (individual developer).</p>
+                <div class="cognify-writeup">
+                <h2>Who this page is for</h2>
+                <p>Use this page to delete a Cognify email account or cloud guest account (for players aged 13 and over).</p>
+                <p>If you are under 13, your data (including date of birth and generation label) is stored only on your device, so there is no cloud account to delete. Uninstalling Cognify or clearing app data in Android settings removes it. Parents can use the web request form on a child's behalf if a cloud account exists.</p>
+
+                <h2>How to delete your account</h2>
+                <h3>In the app</h3>
+                <ol>
+                    <li>Open Cognify while signed in to the email account or cloud guest account you want to delete.</li>
+                    <li>Go to Settings &gt; Delete account and confirm.</li>
+                </ol>
+                <p>In-app deletion removes your sign-in account and cloud data directly. Cloud guest accounts can delete the same way.</p>
+
+                <h3>On the web</h3>
+                <p>If you no longer have the app, use the <a href="https://docs.google.com/forms/d/e/1FAIpQLSd6I6uEnByJTUiGW9IBjQYY_BHrSamDRv4sPmiVQl59DQ41GQ/viewform">web request form</a>. The form asks for the account email or guest ID, plus an optional reason.</p>
+                <p>We may ask you to confirm that the account belongs to you before we delete it. Requests are processed in the order received and completed within a reasonable time, subject to applicable legal deadlines.</p>
+
+                <h2>Data that is deleted</h2>
+                <p>Deleting your account removes your Firebase Authentication sign-in and all cloud data:</p>
+                <ul>
+                    <li>Profile, preferences, player name, avatar, date of birth, and generation label.</li>
+                    <li>Progress, resumable game boards, XP, levels, trophies, missions, inventory, and progress history.</li>
+                    <li>Dated plays and results.</li>
+                    <li>Economy receipts and history (virtual Cognits rewards and spends).</li>
+                    <li>Issued and solved puzzle history.</li>
+                    <li>Key backups.</li>
+                    <li>Your username.</li>
+                </ul>
+                <p>When you delete in the app, Cognify also clears the local copy of that account on your device. Resetting gameplay is a separate action inside the app and does not delete your account.</p>
+
+                <h2>Data that may remain temporarily</h2>
+                <ul>
+                    <li><strong>Web deletion request record:</strong> if you submit a web request, we keep a minimal record of the request and its status only as long as needed to finish it and comply with legal obligations.</li>
+                    <li><strong>Third-party logs:</strong> usage events, crash logs, and ad records already received by Google Analytics for Firebase, Crashlytics, and Google Mobile Ads may remain under Google's own retention settings and policies.</li>
+                    <li><strong>Backups:</strong> if backups exist, deleted data is removed as backups cycle out.</li>
+                </ul>
+                <p>Inactive cloud guest accounts may expire or be deleted after 365 days of inactivity (each login or online open resets the 365-day window). Detailed progress history uses a 90-day detail window while an account is active, which is separate from account deletion.</p>
+
+                <h2>Contact</h2>
+                <p>Developer: Hitesh Goyal (individual developer). Contact: <a href="mailto:support.cognify@gmail.com">support.cognify@gmail.com</a>.</p>
+                <p>Read the <a href="/cognify/privacy/">privacy policy</a> and <a href="/cognify/terms/">terms of use</a> for full details.</p>
+            </div>
+            </section>
+
+            <footer class="cognify-footer">
+                <div class="cognify-links">
+                    <a href="/cognify/">Cognify</a>
+                    <a href="/cognify/privacy/">Privacy policy</a>
+                    <a href="/cognify/terms/">Terms of use</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <script src="/cognify/cognify.js" defer></script>
+</body>
+
+</html>

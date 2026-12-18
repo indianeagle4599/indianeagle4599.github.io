@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1158 522" role="img" aria-label="Cognify wordmark">
+  <!-- Straight-C: full rings with a rectangular right-side notch (horizontal top/bottom). App icon keeps its diagonal cut. -->
+  <defs>
+    <mask id="cognify-straight-c-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="1158" height="522">
+      <rect x="0" y="0" width="1158" height="522" fill="#ffffff"/>
+      <rect x="250" y="168" width="200" height="124" fill="#000000"/>
+    </mask>
+  </defs>
+  <g transform="translate(10, 26)">
+    <g fill="none" stroke="#8578D8" stroke-linecap="butt" mask="url(#cognify-straight-c-cutout)">
+      <circle cx="216" cy="230" r="181.5" stroke-width="8" opacity="0.10"/>
+      <circle cx="216" cy="230" r="161" stroke-width="15" opacity="0.36"/>
+      <circle cx="216" cy="230" r="107.75" stroke-width="72"/>
+    </g>
+  </g>
+  <text x="411" y="316" fill="#8578D8" font-family="Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="224" font-weight="600" letter-spacing="-5">ognify</text>
+</svg>
