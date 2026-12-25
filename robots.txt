@@ -20,3 +20,4 @@ Sitemap: https://hiteshgoyal.me/sitemap.xml
 Sitemap: https://hiteshgoyal.me/sitemap-portfolio.xml
 Sitemap: https://hiteshgoyal.me/ask-krishna/sitemap.xml
 Sitemap: https://hiteshgoyal.me/flodoro/sitemap.xml
+Sitemap: https://hiteshgoyal.me/cognify/sitemap.xml
