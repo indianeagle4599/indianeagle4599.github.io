@@ -935,5 +935,93 @@
                 }
             ]
         }
+    },
+{
+        "slug": "cognify",
+        "title": "Cognify",
+        "hubTopic": "tools-apps",
+        "relatedProjects": ["flodoro","ask-krishna"],
+        "logo": "./assets/cognify-logo.png",
+        "featured": true,
+        "summary": "I built Cognify to bring classic puzzles together in one Android app. Players can play offline, switch between games and progress through a shared league system without creating an account.",
+        "seoDescription": "Cognify is a free Android puzzle app I built with React Native and Expo. It plays offline without an account, with optional cloud sync and age-aware privacy. Coming soon to Google Play.",
+        "displayTags": ["React Native","Firebase","AdMob","Offline-first"],
+        "tags": ["React Native","Expo","Firebase","AdMob","Offline-first"],
+        "detailOrder": "writeup-media",
+        "links": [
+            {
+                "label": "Visit Website",
+                "url": "https://hiteshgoyal.me/cognify/",
+                "kind": "demo"
+            }
+        ],
+        "writeup": "## Why I built Cognify\n\nI wanted classic puzzles to share one calm place, built around a simple idea: making thinking fun again. So I built Cognify, a free Android app where Sudoku, Mastermind, Memorify and Battleship sit together, and I owned it end to end, from the game rules to privacy, ads and the website.\n\n## Making separate games feel like one journey\n\nEach game keeps its own rules. Sudoku is about logic, Mastermind is about breaking a hidden code, Memorify is memory matching, and Battleship is played against the AI or pass-and-play with a friend.\n\nInstead of keeping separate progress for each game, I built one shared progression layer with daily missions, twelve leagues across four realms, game mastery and unlockable styles. Moving between games still feels like one journey.\n\n## Offline first, with a way back\n\nI made play work without an account, and progress is saved on the device first, so a game never depends on a connection. Cloud sync is optional for players who want it.\n\nPlayers who start as guests get a Temporary Account ID and a six-word recovery code, so they can recover that account later without signing up.\n\n## Designing for younger players\n\nI made privacy depend on the player. Players below their country's digital consent age play on the device only, see child-directed, non-personalised ads, and have analytics turned off. Firebase Analytics runs only for consenting adults.\n\n## Keeping ads out of the way\n\nI placed ads only at natural breaks after games, never during a game. Play stays uninterrupted, and the ads still have a place in a free app.\n\n## Accessibility\n\nI wanted players to be able to adjust the app to suit them. Settings include left-handed controls, fewer colours and reduced motion.\n\n## Where it is now\n\nThe Cognify website is live at [hiteshgoyal.me/cognify](https://hiteshgoyal.me/cognify/), and the app is coming soon to Google Play.",
+        "writeupAfter": "## Architecture\n\nThe app is built with Expo and React Native. Game state and progress live in local storage on the device, and Firebase Authentication and Cloud Firestore handle optional sync. Google AdMob serves ads, Expo Updates delivers over-the-air updates, and the website covers the product, privacy and account pages.\n\n```diagram\n<figure class=\"project-diagram\" role=\"img\" aria-label=\"Architecture: the Cognify app, built with Expo and React Native, keeps play in local storage on the device, optionally syncs through Firebase Authentication and Cloud Firestore, shows ads through Google AdMob, and receives over-the-air updates through Expo Updates. The Cognify website is at hiteshgoyal.me/cognify.\">\n<div class=\"project-diagram-grid\">\n<div class=\"project-diagram-node project-diagram-updates\"><strong>Expo Updates</strong><span>Over-the-air updates</span></div>\n<div class=\"project-diagram-node project-diagram-app\"><strong>Cognify app</strong><span>Expo / React Native</span></div>\n<div class=\"project-diagram-node project-diagram-local\"><strong>Local storage</strong><span>Play and progress on the device</span></div>\n<div class=\"project-diagram-node project-diagram-firebase\"><strong>Firebase</strong><span>Auth and Firestore, optional sync</span></div>\n<div class=\"project-diagram-node project-diagram-ads\"><strong>AdMob</strong><span>Ads at breaks after games</span></div>\n<div class=\"project-diagram-node project-diagram-web\"><strong>Website</strong><span>hiteshgoyal.me/cognify</span></div>\n</div>\n</figure>\n```\n\n## Tech stack\n\n- React Native and Expo, with Expo Updates\n- Firebase Authentication, Cloud Firestore and Crashlytics, plus Firebase Analytics for consenting adults\n- Google AdMob\n- A static website on GitHub Pages",
+        "media": {
+            "blocks": [
+                {
+                    "presentation": "gallery",
+                    "title": "Screens from the app",
+                    "items": [
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/19-sudoku-9x9-light.webp",
+                            "srcDark": "./assets/projects/cognify/19-sudoku-9x9-dark.webp",
+                            "alt": "Cognify Sudoku screen with a 9x9 board in progress",
+                            "title": "Sudoku",
+                            "caption": "A 9x9 Sudoku game in progress."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/20-mastermind-mid-light.webp",
+                            "srcDark": "./assets/projects/cognify/20-mastermind-mid-dark.webp",
+                            "alt": "Cognify Mastermind screen with rows of colour guesses and their clues",
+                            "title": "Mastermind",
+                            "caption": "Breaking a hidden code, guess by guess."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/21-memorify-early-light.webp",
+                            "srcDark": "./assets/projects/cognify/21-memorify-early-dark.webp",
+                            "alt": "Cognify Memorify memory matching screen with one tile revealed and two matched",
+                            "title": "Memorify",
+                            "caption": "Memory matching, early in a game."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/23-battleship-mid-light.webp",
+                            "srcDark": "./assets/projects/cognify/23-battleship-mid-dark.webp",
+                            "alt": "Cognify Battleship screen showing the target grid during a game",
+                            "title": "Battleship",
+                            "caption": "Played against the AI or pass-and-play with a friend."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/25-pursuit-iron-light.webp",
+                            "srcDark": "./assets/projects/cognify/25-pursuit-iron-dark.webp",
+                            "alt": "Cognify Pursuit screen showing the Industrial realm and its Iron leagues",
+                            "title": "Leagues",
+                            "caption": "Pursuit shows progress through the leagues of a realm."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/24-missions-mixed-light.webp",
+                            "srcDark": "./assets/projects/cognify/24-missions-mixed-dark.webp",
+                            "alt": "Cognify daily missions screen listing missions with their progress",
+                            "title": "Daily missions",
+                            "caption": "Daily missions give each day something to work towards."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/27-pursuit-hof-light.webp",
+                            "srcDark": "./assets/projects/cognify/27-pursuit-hof-dark.webp",
+                            "alt": "Cognify league promotion screen showing a trophy and Hall of Fame",
+                            "title": "Hall of Fame",
+                            "caption": "A league promotion on the way to the Hall of Fame."
+                        }
+                    ]
+                }
+            ]
+        }
     }
 ]

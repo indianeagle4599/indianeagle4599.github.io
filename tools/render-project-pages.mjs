@@ -107,7 +107,12 @@ function projectActionHtml(project) {
 function renderMarkdown(src) {
     if (!src) return '';
     const codeBlocks = [];
-    const text = escapeHtml(src.replace(/```([a-zA-Z0-9_-]*)\n?([\s\S]*?)```/g, (_, _lang, code) => {
+    const diagrams = [];
+    const text = escapeHtml(src.replace(/```([a-zA-Z0-9_-]*)\n?([\s\S]*?)```/g, (_, lang, code) => {
+        if (lang === 'diagram') {
+            diagrams.push(code.trim());
+            return `\n\n@@DG${diagrams.length - 1}@@\n\n`;
+        }
         codeBlocks.push(code.replace(/\n$/, ''));
         return `\n\n@@CB${codeBlocks.length - 1}@@\n\n`;
     }));
@@ -129,6 +134,8 @@ function renderMarkdown(src) {
         if (!trimmed) return '';
         const codeMatch = trimmed.match(/^@@CB(\d+)@@$/);
         if (codeMatch) return `<pre><code>${escapeHtml(codeBlocks[+codeMatch[1]])}</code></pre>`;
+        const diagramMatch = trimmed.match(/^@@DG(\d+)@@$/);
+        if (diagramMatch) return diagrams[+diagramMatch[1]];
         if (/^### /.test(trimmed)) return `<h3>${inline(trimmed.slice(4))}</h3>`;
         if (/^## /.test(trimmed)) return `<h2>${inline(trimmed.slice(3))}</h2>`;
         if (/^# /.test(trimmed)) return `<h2>${inline(trimmed.slice(2))}</h2>`;
@@ -572,7 +579,8 @@ const EXTERNAL_APPS = [
 const CHILD_SITEMAPS = [
     { loc: 'https://hiteshgoyal.me/sitemap-portfolio.xml', lastmod: '2026-11-07' },
     { loc: 'https://hiteshgoyal.me/ask-krishna/sitemap.xml', lastmod: '2026-11-07' },
-    { loc: 'https://hiteshgoyal.me/flodoro/sitemap.xml', lastmod: '2026-11-09' }
+    { loc: 'https://hiteshgoyal.me/flodoro/sitemap.xml', lastmod: '2026-11-09' },
+    { loc: 'https://hiteshgoyal.me/cognify/sitemap.xml', lastmod: '2026-12-26' }
 ];
 
 function portfolioSitemap(projects) {
