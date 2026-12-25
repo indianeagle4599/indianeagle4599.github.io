@@ -174,119 +174,6 @@
         }
     },
     {
-        "slug": "ask-krishna",
-        "title": "Ask Krishna",
-        "hubTopic": "tools-apps",
-        "relatedProjects": ["flodoro", "media-search-engine"],
-        "logo": "./assets/ask-krishna-logo.svg",
-        "featured": true,
-        "summary": "Ask Krishna has two modes. Reflect lets you hold a question in mind and open the Bhagavad Gita to up to five random passages for guidance. Read Gita covers all 18 chapters.",
-        "seoDescription": "Ask Krishna: hold a question silently and open up to five random Gita passages, or use Read Gita for all 18 chapters. Nothing is typed or stored.",
-        "highlights": [
-            "Reflect follows an old practice: when you're torn or confused, hold your question in mind and open the Bhagavad Gita to a random page for guidance; if none answers, take it as a sign to wait.",
-            "Read Gita covers all 18 chapters, with Sanskrit text and English and Hindi meanings.",
-            "Bookmarks, your reading position, and saved image cards stay on the device; the question is never typed or stored."
-        ],
-        "displayTags": [
-            "Local-first",
-            "i18n",
-            "Static Site"
-        ],
-        "tags": [
-            "JavaScript",
-            "Vanilla JS",
-            "Static Site",
-            "i18n",
-            "Local-first"
-        ],
-        "license": "MIT",
-        "links": [
-            {
-                "label": "GitHub",
-                "url": "https://github.com/indianeagle4599/ask-krishna",
-                "kind": "github"
-            },
-            {
-                "label": "Live Demo",
-                "url": "https://hiteshgoyal.me/ask-krishna/",
-                "kind": "demo"
-            }
-        ],
-        "writeup": "## What it is\n\nAsk Krishna has two modes.\n\nReflect follows an old practice for moments when you're torn or confused: hold your question in mind and open the Bhagavad Gita to a random page for guidance. You can open up to five random passages. If one answers you, good. If none does, take it as the Gita telling you to wait. Five is a suggestion, not an enforced limit. Your question is never typed or stored.\n\nBefore reading, a short mantra appears as a purification pause because you're about to read words spoken by the Lord Himself.\n\nRead Gita lets you read all 18 chapters, navigate by chapter and verse, and view Sanskrit text with English or Hindi meanings.\n\n## How it is built\n\nThe site is static, with no application server. Bookmarks, your reading position, and other reading state stay on the device. Passages and verses can be saved as image cards generated in the browser. Interface strings and meanings load from static language files.\n\n## Why it exists\n\nUnlike a chatbot, there is nothing to type and nothing to ask. You simply hold your question in mind, and a passage appears.",
-        "media": {
-            "blocks": [
-                {
-                    "presentation": "gallery",
-                    "title": "Reflection journey",
-                    "items": [
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/reflection-begin.png",
-                            "alt": "Ask Krishna Bhagavad Gita app opening screen with the Hare Krishna mahamantra and a Begin action",
-                            "title": "Begin",
-                            "caption": "The opening screen starts from the Hare Krishna mahamantra."
-                        },
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/reflection-purification.png",
-                            "alt": "Ask Krishna purification screen showing a Sanskrit verse and English translation",
-                            "title": "Prepare",
-                            "caption": "A short mantra appears as a purification pause because you're about to read words spoken by the Lord Himself."
-                        },
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/reflection-question.png",
-                            "alt": "Ask Krishna screen that says Hold your question silently, with a Receive action",
-                            "title": "Hold the question",
-                            "caption": "The question stays in your mind and is never typed or stored."
-                        },
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/reflection-passage.png",
-                            "alt": "Ask Krishna passage screen with a Bhagavad Gita verse in Sanskrit and English, plus Read in Gita and Save actions",
-                            "title": "Receive a passage",
-                            "caption": "A random passage opened while the question stays in your mind, with actions to read it in context or save it."
-                        }
-                    ]
-                },
-                {
-                    "presentation": "gallery",
-                    "title": "Read Gita",
-                    "items": [
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/read-index.png",
-                            "alt": "Ask Krishna Read Gita index with a Bhagavad Gita chapter picker and a numbered shloka grid",
-                            "title": "Chapter index",
-                            "caption": "All 18 chapters are reachable from the verse index."
-                        },
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/read-reader.png",
-                            "alt": "Ask Krishna Read Gita reader showing a Bhagavad Gita shloka in Sanskrit with its English meaning",
-                            "title": "English meaning",
-                            "caption": "A single shloka with Sanskrit and the English meaning."
-                        },
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/read-hindi.png",
-                            "alt": "Ask Krishna Read Gita reader showing a Bhagavad Gita shloka in Sanskrit with its Hindi meaning",
-                            "title": "Hindi meaning",
-                            "caption": "The same reader with the Hindi meaning."
-                        },
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/ask-krishna/saved-card.png",
-                            "alt": "Ask Krishna saved PNG card with a Bhagavad Gita verse in Sanskrit and its English translation",
-                            "title": "Saved card",
-                            "caption": "A passage or verse saved as a PNG generated in the browser."
-                        }
-                    ]
-                }
-            ]
-        }
-    },
-    {
         "slug": "media-search-engine",
         "title": "Aftersight",
         "hubTopic": "llm-retrieval",
@@ -374,6 +261,94 @@
                             "alt": "Aftersight media detail view with an agreement image, its AI-generated summary, file metadata, and relevance controls",
                             "title": "Result inspection",
                             "caption": "A selected result exposes the source image, generated summary, file metadata, management actions, and relevance feedback."
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "slug": "cognify",
+        "title": "Cognify",
+        "hubTopic": "tools-apps",
+        "relatedProjects": ["flodoro","ask-krishna"],
+        "logo": "./assets/cognify-logo.png",
+        "featured": true,
+        "summary": "I built Cognify to bring classic puzzles together in one Android app. Players can play offline, switch between games and progress through a shared league system without creating an account.",
+        "seoDescription": "Cognify is a free Android puzzle app I built with React Native and Expo. It plays offline without an account, with optional cloud sync and age-aware privacy. Coming soon to Google Play.",
+        "displayTags": ["React Native","Firebase","AdMob","Offline-first"],
+        "tags": ["React Native","Expo","Firebase","AdMob","Offline-first"],
+        "detailOrder": "writeup-media",
+        "links": [
+            {
+                "label": "Visit Website",
+                "url": "https://hiteshgoyal.me/cognify/",
+                "kind": "demo"
+            }
+        ],
+        "writeup": "## Why I built Cognify\n\nI wanted classic puzzles to share one calm place, built around a simple idea: making thinking fun again. So I built Cognify, a free Android app where Sudoku, Mastermind, Memorify and Battleship sit together, and I owned it end to end, from the game rules to privacy, ads and the website.\n\n## Making separate games feel like one journey\n\nEach game keeps its own rules. Sudoku is about logic, Mastermind is about breaking a hidden code, Memorify is memory matching, and Battleship is played against the AI or pass-and-play with a friend.\n\nInstead of keeping separate progress for each game, I built one shared progression layer with daily missions, twelve leagues across four realms, game mastery and unlockable styles. Moving between games still feels like one journey.\n\n## Offline first, with a way back\n\nI made play work without an account, and progress is saved on the device first, so a game never depends on a connection. Cloud sync is optional for players who want it.\n\nPlayers who start as guests get a Temporary Account ID and a six-word recovery code, so they can recover that account later without signing up.\n\n## Designing for younger players\n\nI made privacy depend on the player. Players below their country's digital consent age play on the device only, see child-directed, non-personalised ads, and have analytics turned off. Firebase Analytics runs only for consenting adults.\n\n## Keeping ads out of the way\n\nI placed ads only at natural breaks after games, never during a game. Play stays uninterrupted, and the ads still have a place in a free app.\n\n## Accessibility\n\nI wanted players to be able to adjust the app to suit them. Settings include left-handed controls, fewer colours and reduced motion.\n\n## Where it is now\n\nThe Cognify website is live at [hiteshgoyal.me/cognify](https://hiteshgoyal.me/cognify/), and the app is coming soon to Google Play.",
+        "writeupAfter": "## Architecture\n\nThe app is built with Expo and React Native. Game state and progress live in local storage on the device, and Firebase Authentication and Cloud Firestore handle optional sync. Google AdMob serves ads, Expo Updates delivers over-the-air updates, and the website covers the product, privacy and account pages.\n\n```diagram\n<figure class=\"project-diagram\" role=\"img\" aria-label=\"Architecture: the Cognify app, built with Expo and React Native, keeps play in local storage on the device, optionally syncs through Firebase Authentication and Cloud Firestore, shows ads through Google AdMob, and receives over-the-air updates through Expo Updates. The Cognify website is at hiteshgoyal.me/cognify.\">\n<div class=\"project-diagram-grid\">\n<div class=\"project-diagram-node project-diagram-updates\"><strong>Expo Updates</strong><span>Over-the-air updates</span></div>\n<div class=\"project-diagram-node project-diagram-app\"><strong>Cognify app</strong><span>Expo / React Native</span></div>\n<div class=\"project-diagram-node project-diagram-local\"><strong>Local storage</strong><span>Play and progress on the device</span></div>\n<div class=\"project-diagram-node project-diagram-firebase\"><strong>Firebase</strong><span>Auth and Firestore, optional sync</span></div>\n<div class=\"project-diagram-node project-diagram-ads\"><strong>AdMob</strong><span>Ads at breaks after games</span></div>\n<div class=\"project-diagram-node project-diagram-web\"><strong>Website</strong><span>hiteshgoyal.me/cognify</span></div>\n</div>\n</figure>\n```\n\n## Tech stack\n\n- React Native and Expo, with Expo Updates\n- Firebase Authentication, Cloud Firestore and Crashlytics, plus Firebase Analytics for consenting adults\n- Google AdMob\n- A static website on GitHub Pages",
+        "media": {
+            "blocks": [
+                {
+                    "presentation": "gallery",
+                    "title": "Screens from the app",
+                    "items": [
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/19-sudoku-9x9-light.webp",
+                            "srcDark": "./assets/projects/cognify/19-sudoku-9x9-dark.webp",
+                            "alt": "Cognify Sudoku screen with a 9x9 board in progress",
+                            "title": "Sudoku",
+                            "caption": "A 9x9 Sudoku game in progress."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/20-mastermind-mid-light.webp",
+                            "srcDark": "./assets/projects/cognify/20-mastermind-mid-dark.webp",
+                            "alt": "Cognify Mastermind screen with rows of colour guesses and their clues",
+                            "title": "Mastermind",
+                            "caption": "Breaking a hidden code, guess by guess."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/21-memorify-early-light.webp",
+                            "srcDark": "./assets/projects/cognify/21-memorify-early-dark.webp",
+                            "alt": "Cognify Memorify memory matching screen with one tile revealed and two matched",
+                            "title": "Memorify",
+                            "caption": "Memory matching, early in a game."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/23-battleship-mid-light.webp",
+                            "srcDark": "./assets/projects/cognify/23-battleship-mid-dark.webp",
+                            "alt": "Cognify Battleship screen showing the target grid during a game",
+                            "title": "Battleship",
+                            "caption": "Played against the AI or pass-and-play with a friend."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/25-pursuit-iron-light.webp",
+                            "srcDark": "./assets/projects/cognify/25-pursuit-iron-dark.webp",
+                            "alt": "Cognify Pursuit screen showing the Industrial realm and its Iron leagues",
+                            "title": "Leagues",
+                            "caption": "Pursuit shows progress through the leagues of a realm."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/24-missions-mixed-light.webp",
+                            "srcDark": "./assets/projects/cognify/24-missions-mixed-dark.webp",
+                            "alt": "Cognify daily missions screen listing missions with their progress",
+                            "title": "Daily missions",
+                            "caption": "Daily missions give each day something to work towards."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/cognify/27-pursuit-hof-light.webp",
+                            "srcDark": "./assets/projects/cognify/27-pursuit-hof-dark.webp",
+                            "alt": "Cognify league promotion screen showing a trophy and Hall of Fame",
+                            "title": "Hall of Fame",
+                            "caption": "A league promotion on the way to the Hall of Fame."
                         }
                     ]
                 }
@@ -607,6 +582,119 @@
         }
     },
     {
+        "slug": "ask-krishna",
+        "title": "Ask Krishna",
+        "hubTopic": "tools-apps",
+        "relatedProjects": ["flodoro", "media-search-engine"],
+        "logo": "./assets/ask-krishna-logo.svg",
+        "featured": true,
+        "summary": "Ask Krishna has two modes. Reflect lets you hold a question in mind and open the Bhagavad Gita to up to five random passages for guidance. Read Gita covers all 18 chapters.",
+        "seoDescription": "Ask Krishna: hold a question silently and open up to five random Gita passages, or use Read Gita for all 18 chapters. Nothing is typed or stored.",
+        "highlights": [
+            "Reflect follows an old practice: when you're torn or confused, hold your question in mind and open the Bhagavad Gita to a random page for guidance; if none answers, take it as a sign to wait.",
+            "Read Gita covers all 18 chapters, with Sanskrit text and English and Hindi meanings.",
+            "Bookmarks, your reading position, and saved image cards stay on the device; the question is never typed or stored."
+        ],
+        "displayTags": [
+            "Local-first",
+            "i18n",
+            "Static Site"
+        ],
+        "tags": [
+            "JavaScript",
+            "Vanilla JS",
+            "Static Site",
+            "i18n",
+            "Local-first"
+        ],
+        "license": "MIT",
+        "links": [
+            {
+                "label": "GitHub",
+                "url": "https://github.com/indianeagle4599/ask-krishna",
+                "kind": "github"
+            },
+            {
+                "label": "Live Demo",
+                "url": "https://hiteshgoyal.me/ask-krishna/",
+                "kind": "demo"
+            }
+        ],
+        "writeup": "## What it is\n\nAsk Krishna has two modes.\n\nReflect follows an old practice for moments when you're torn or confused: hold your question in mind and open the Bhagavad Gita to a random page for guidance. You can open up to five random passages. If one answers you, good. If none does, take it as the Gita telling you to wait. Five is a suggestion, not an enforced limit. Your question is never typed or stored.\n\nBefore reading, a short mantra appears as a purification pause because you're about to read words spoken by the Lord Himself.\n\nRead Gita lets you read all 18 chapters, navigate by chapter and verse, and view Sanskrit text with English or Hindi meanings.\n\n## How it is built\n\nThe site is static, with no application server. Bookmarks, your reading position, and other reading state stay on the device. Passages and verses can be saved as image cards generated in the browser. Interface strings and meanings load from static language files.\n\n## Why it exists\n\nUnlike a chatbot, there is nothing to type and nothing to ask. You simply hold your question in mind, and a passage appears.",
+        "media": {
+            "blocks": [
+                {
+                    "presentation": "gallery",
+                    "title": "Reflection journey",
+                    "items": [
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/reflection-begin.png",
+                            "alt": "Ask Krishna Bhagavad Gita app opening screen with the Hare Krishna mahamantra and a Begin action",
+                            "title": "Begin",
+                            "caption": "The opening screen starts from the Hare Krishna mahamantra."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/reflection-purification.png",
+                            "alt": "Ask Krishna purification screen showing a Sanskrit verse and English translation",
+                            "title": "Prepare",
+                            "caption": "A short mantra appears as a purification pause because you're about to read words spoken by the Lord Himself."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/reflection-question.png",
+                            "alt": "Ask Krishna screen that says Hold your question silently, with a Receive action",
+                            "title": "Hold the question",
+                            "caption": "The question stays in your mind and is never typed or stored."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/reflection-passage.png",
+                            "alt": "Ask Krishna passage screen with a Bhagavad Gita verse in Sanskrit and English, plus Read in Gita and Save actions",
+                            "title": "Receive a passage",
+                            "caption": "A random passage opened while the question stays in your mind, with actions to read it in context or save it."
+                        }
+                    ]
+                },
+                {
+                    "presentation": "gallery",
+                    "title": "Read Gita",
+                    "items": [
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/read-index.png",
+                            "alt": "Ask Krishna Read Gita index with a Bhagavad Gita chapter picker and a numbered shloka grid",
+                            "title": "Chapter index",
+                            "caption": "All 18 chapters are reachable from the verse index."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/read-reader.png",
+                            "alt": "Ask Krishna Read Gita reader showing a Bhagavad Gita shloka in Sanskrit with its English meaning",
+                            "title": "English meaning",
+                            "caption": "A single shloka with Sanskrit and the English meaning."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/read-hindi.png",
+                            "alt": "Ask Krishna Read Gita reader showing a Bhagavad Gita shloka in Sanskrit with its Hindi meaning",
+                            "title": "Hindi meaning",
+                            "caption": "The same reader with the Hindi meaning."
+                        },
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/ask-krishna/saved-card.png",
+                            "alt": "Ask Krishna saved PNG card with a Bhagavad Gita verse in Sanskrit and its English translation",
+                            "title": "Saved card",
+                            "caption": "A passage or verse saved as a PNG generated in the browser."
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
         "slug": "flodoro",
         "title": "Flodoro",
         "hubTopic": "tools-apps",
@@ -820,57 +908,6 @@
         }
     },
     {
-        "slug": "fuzzy-hybrid-stock-trading",
-        "title": "Fuzzy Hybrid Model for Stock Trading",
-        "hubTopic": "research",
-        "relatedProjects": ["ai-generated-image-classifier", "audiobench"],
-        "logo": "./assets/fuzzy-hybrid-stock-trading-logo.svg",
-        "logoTone": "on-dark",
-        "summary": "In this stock-trading research project, I reduced the predictor's inputs from 96 values to 26, then combined a deep-learning price predictor with fuzzy buy, sell, or hold rules.",
-        "seoDescription": "Stock-trading research that reduced model inputs from 96 to 26, then combined deep learning with fuzzy logic for buy, sell or hold decisions.",
-        "highlights": [
-            "I reduced the values fed into the predictor from 96 to 26—about 73% fewer—through domain-led feature engineering.",
-            "I paired a GRU-LSTM attention model with fuzzy rules that convert continuous market signals into buy, sell, or hold actions.",
-            "The final system predicted next-day direction correctly about 61% of the time—roughly 13 percentage points above the reported baseline."
-        ],
-        "displayTags": [
-            "Python",
-            "PyTorch",
-            "Fuzzy Logic"
-        ],
-        "tags": [
-            "Python",
-            "PyTorch",
-            "Fuzzy Logic",
-            "Feature Engineering"
-        ],
-        "detailOrder": "writeup-media",
-        "links": [
-            {
-                "label": "GitHub",
-                "url": "https://github.com/tristan-till/ai6124-project/tree/main",
-                "kind": "github"
-            }
-        ],
-        "writeup": "## What it is\n\nCoursework project with Tristan Till. The system predicts next-day stock direction, then uses a fuzzy trading head to convert market signals into buy, sell, or hold actions for a simulated portfolio.\n\nPrimary reported stock: Exxon Mobil (XOM). Market data came from Yahoo Finance, with a chronological train / validation / test split.\n\n## My contribution: feature-space redesign\n\nEarly versions fed the sequence model a broad input table: 16 engineered columns across 6 market series, producing **96 backbone input channels**.\n\nThrough domain analysis and feature engineering, I redesigned that into a smaller, more targeted representation that shipped in the final system:\n\n- **13** engineered features per ticker, emphasizing relative price and volume changes and multi-scale momentum / trend signals (including RSI and volume-aware RSI across short, medium, and longer windows, plus ROC, MACD, and a volume MACD signal)\n- **Target stock + S&P 500 only**\n- **26 backbone input channels** total\n\nExact change: **96 → 26 channels (~72.9% fewer)**. The redesign replaced a broad, weakly focused representation with a smaller set of targeted market and momentum signals.\n\n## Why the redesign mattered\n\nThe predictor received far fewer channels at each timestep, reducing input complexity. The final system also used a much smaller recurrent configuration than the early oversized stack. Together, that made training and iteration substantially lighter. No exact runtime multiplier is claimed.\n\n## How the full system worked\n\nAt a high level:\n\n**26-channel market representation → GRU-LSTM-Attention predictor → next-day price-change signal → fuzzy trading head → buy / sell / hold**\n\nThe predictor reads a 60-day window of the 26 channels and estimates next-day price change.\n\nThe trading head is separate. It does not take the full sequence tensor. It receives a compact set of **8 scalars** (momentum and trend-style signals for the target and S&P 500, the predictor’s output, and portfolio liquidity).\n\nInstead of hard thresholds, the fuzzy head maps continuous signals into degrees such as low, medium, and high, then combines them through learned rules. Each of the 8 inputs is scored by three triangular membership functions (**24 membership grades**). Three objective-specific fuzzy heads (return, risk-adjusted return, and drawdown) vote by majority for the final action.\n\n**96 → 26** is the backbone input reduction. **8 → 24 membership grades** is a later fuzzy expansion. They are different stages.\n\n## Results\n\n**Directional hit rate** means how often the predictor got the next-day up/down direction correct.\n\n**Exxon Mobil (final reported system):**\n\n- Reported baselines (zero-change / LSTM): **47.74%**\n- Final GRU-LSTM-Attention system: **61.29%**\n- Difference: **+13.55 percentage points**\n\nThese are final-system results. The redesigned representation is what that system trained on; the repository does not preserve a controlled old-96-channel versus new-26-channel comparison proving the feature redesign alone caused the entire gain.\n\n## Transfer to Chevron\n\nThe backbone was fine-tuned for Chevron (CVX) while the fuzzy logic was retained, as a check beyond Exxon. Directional performance there did not beat the LSTM baseline (hybrid **53.55%** vs LSTM **56.13%**). Transfer is supporting context, not the headline.\n\n## What the experiments suggested\n\nAblations suggested the fuzzy trading head relied meaningfully on engineered market signals rather than simply mirroring day-ahead prediction quality.\n\n## Technical implementation\n\nPython and PyTorch for the sequence model; a custom genetically trained fuzzy inference system (GenFIS) for the trading head; Yahoo Finance market data; chronological train / validation / test split.\n\n## Team attribution\n\nCoursework project with Tristan Till. My contribution focused on the feature-space redesign that became the shipped backbone input representation.",
-        "media": {
-            "blocks": [
-                {
-                    "presentation": "gallery",
-                    "items": [
-                        {
-                            "type": "image",
-                            "src": "./assets/projects/fuzzy-hybrid-stock-trading/model-architecture.png",
-                            "alt": "Fuzzy hybrid stock-trading model architecture: a GRU-LSTM-Attention backbone feeding three objective-specific GenFIS fuzzy-inference heads and an aggregation layer",
-                            "title": "Hybrid model architecture",
-                            "caption": "A GRU-LSTM-Attention backbone feeds objective-specific GenFIS heads for cumulative reward, Sharpe ratio, and maximum drawdown before aggregation."
-                        }
-                    ]
-                }
-            ]
-        }
-    },
-    {
         "slug": "ai-generated-image-classifier",
         "title": "Detecting AI Generated Images",
         "hubTopic": "computer-vision",
@@ -930,6 +967,57 @@
                             "alt": "Confusion matrices for the best Swin V2 Tiny checkpoint classifying AI-generated vs human-made images, train and validation splits",
                             "title": "Best-checkpoint confusion matrices",
                             "caption": "Train and validation confusion matrices for the selected checkpoint of the same Swin V2 Tiny run — evaluation evidence for that experiment, used when deciding what to try next."
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "slug": "fuzzy-hybrid-stock-trading",
+        "title": "Fuzzy Hybrid Model for Stock Trading",
+        "hubTopic": "research",
+        "relatedProjects": ["ai-generated-image-classifier", "audiobench"],
+        "logo": "./assets/fuzzy-hybrid-stock-trading-logo.svg",
+        "logoTone": "on-dark",
+        "summary": "In this stock-trading research project, I reduced the predictor's inputs from 96 values to 26, then combined a deep-learning price predictor with fuzzy buy, sell, or hold rules.",
+        "seoDescription": "Stock-trading research that reduced model inputs from 96 to 26, then combined deep learning with fuzzy logic for buy, sell or hold decisions.",
+        "highlights": [
+            "I reduced the values fed into the predictor from 96 to 26—about 73% fewer—through domain-led feature engineering.",
+            "I paired a GRU-LSTM attention model with fuzzy rules that convert continuous market signals into buy, sell, or hold actions.",
+            "The final system predicted next-day direction correctly about 61% of the time—roughly 13 percentage points above the reported baseline."
+        ],
+        "displayTags": [
+            "Python",
+            "PyTorch",
+            "Fuzzy Logic"
+        ],
+        "tags": [
+            "Python",
+            "PyTorch",
+            "Fuzzy Logic",
+            "Feature Engineering"
+        ],
+        "detailOrder": "writeup-media",
+        "links": [
+            {
+                "label": "GitHub",
+                "url": "https://github.com/tristan-till/ai6124-project/tree/main",
+                "kind": "github"
+            }
+        ],
+        "writeup": "## What it is\n\nCoursework project with Tristan Till. The system predicts next-day stock direction, then uses a fuzzy trading head to convert market signals into buy, sell, or hold actions for a simulated portfolio.\n\nPrimary reported stock: Exxon Mobil (XOM). Market data came from Yahoo Finance, with a chronological train / validation / test split.\n\n## My contribution: feature-space redesign\n\nEarly versions fed the sequence model a broad input table: 16 engineered columns across 6 market series, producing **96 backbone input channels**.\n\nThrough domain analysis and feature engineering, I redesigned that into a smaller, more targeted representation that shipped in the final system:\n\n- **13** engineered features per ticker, emphasizing relative price and volume changes and multi-scale momentum / trend signals (including RSI and volume-aware RSI across short, medium, and longer windows, plus ROC, MACD, and a volume MACD signal)\n- **Target stock + S&P 500 only**\n- **26 backbone input channels** total\n\nExact change: **96 → 26 channels (~72.9% fewer)**. The redesign replaced a broad, weakly focused representation with a smaller set of targeted market and momentum signals.\n\n## Why the redesign mattered\n\nThe predictor received far fewer channels at each timestep, reducing input complexity. The final system also used a much smaller recurrent configuration than the early oversized stack. Together, that made training and iteration substantially lighter. No exact runtime multiplier is claimed.\n\n## How the full system worked\n\nAt a high level:\n\n**26-channel market representation → GRU-LSTM-Attention predictor → next-day price-change signal → fuzzy trading head → buy / sell / hold**\n\nThe predictor reads a 60-day window of the 26 channels and estimates next-day price change.\n\nThe trading head is separate. It does not take the full sequence tensor. It receives a compact set of **8 scalars** (momentum and trend-style signals for the target and S&P 500, the predictor’s output, and portfolio liquidity).\n\nInstead of hard thresholds, the fuzzy head maps continuous signals into degrees such as low, medium, and high, then combines them through learned rules. Each of the 8 inputs is scored by three triangular membership functions (**24 membership grades**). Three objective-specific fuzzy heads (return, risk-adjusted return, and drawdown) vote by majority for the final action.\n\n**96 → 26** is the backbone input reduction. **8 → 24 membership grades** is a later fuzzy expansion. They are different stages.\n\n## Results\n\n**Directional hit rate** means how often the predictor got the next-day up/down direction correct.\n\n**Exxon Mobil (final reported system):**\n\n- Reported baselines (zero-change / LSTM): **47.74%**\n- Final GRU-LSTM-Attention system: **61.29%**\n- Difference: **+13.55 percentage points**\n\nThese are final-system results. The redesigned representation is what that system trained on; the repository does not preserve a controlled old-96-channel versus new-26-channel comparison proving the feature redesign alone caused the entire gain.\n\n## Transfer to Chevron\n\nThe backbone was fine-tuned for Chevron (CVX) while the fuzzy logic was retained, as a check beyond Exxon. Directional performance there did not beat the LSTM baseline (hybrid **53.55%** vs LSTM **56.13%**). Transfer is supporting context, not the headline.\n\n## What the experiments suggested\n\nAblations suggested the fuzzy trading head relied meaningfully on engineered market signals rather than simply mirroring day-ahead prediction quality.\n\n## Technical implementation\n\nPython and PyTorch for the sequence model; a custom genetically trained fuzzy inference system (GenFIS) for the trading head; Yahoo Finance market data; chronological train / validation / test split.\n\n## Team attribution\n\nCoursework project with Tristan Till. My contribution focused on the feature-space redesign that became the shipped backbone input representation.",
+        "media": {
+            "blocks": [
+                {
+                    "presentation": "gallery",
+                    "items": [
+                        {
+                            "type": "image",
+                            "src": "./assets/projects/fuzzy-hybrid-stock-trading/model-architecture.png",
+                            "alt": "Fuzzy hybrid stock-trading model architecture: a GRU-LSTM-Attention backbone feeding three objective-specific GenFIS fuzzy-inference heads and an aggregation layer",
+                            "title": "Hybrid model architecture",
+                            "caption": "A GRU-LSTM-Attention backbone feeds objective-specific GenFIS heads for cumulative reward, Sharpe ratio, and maximum drawdown before aggregation."
                         }
                     ]
                 }

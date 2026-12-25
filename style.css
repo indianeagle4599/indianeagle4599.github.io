@@ -1635,6 +1635,8 @@ body.nav-open {
 .tag-icon--fastapi { --tag-mask: url("assets/icons/fastapi.svg"); }
 .tag-icon--streamlit { --tag-mask: url("assets/icons/streamlit.svg"); }
 .tag-icon--react { --tag-mask: url("assets/icons/react.svg"); }
+.tag-icon--firebase { --tag-mask: url("assets/icons/firebase.svg"); }
+.tag-icon--admob { --tag-mask: url("assets/icons/admob.svg"); }
 .tag-icon--googlegemini { --tag-mask: url("assets/icons/googlegemini.svg"); }
 .tag-icon--celery { --tag-mask: url("assets/icons/celery.svg"); }
 .tag-icon--kaggle { --tag-mask: url("assets/icons/kaggle.svg"); }
@@ -3566,4 +3568,34 @@ body.project-page main > .section .project-demo-grid--lead-gallery .project-medi
         color: ButtonText;
         opacity: 1;
     }
+}
+
+/* Cognify architecture diagram on its project page. */
+.project-diagram { margin: 1rem 0 1.5rem; }
+.project-diagram-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+.project-diagram-node {
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    background: var(--bg-surface);
+    text-align: center;
+    line-height: 1.4;
+}
+.project-diagram-node strong { display: block; }
+.project-diagram-node span { display: block; color: var(--text-muted); font-size: 0.85rem; }
+.project-diagram-app { border-color: var(--text-muted); background: var(--bg-interactive); }
+.project-diagram-updates { grid-area: 1 / 2; }
+.project-diagram-app { grid-area: 2 / 2; }
+.project-diagram-local { grid-area: 3 / 1; }
+.project-diagram-firebase { grid-area: 3 / 2; }
+.project-diagram-ads { grid-area: 3 / 3; }
+.project-diagram-web { grid-area: 4 / 1 / 5 / -1; }
+.project-diagram-web { grid-column: 1 / -1; }
+@media (max-width: 640px) {
+    .project-diagram-grid { grid-template-columns: 1fr; }
+    .project-diagram-grid > .project-diagram-node { grid-area: auto; }
 }

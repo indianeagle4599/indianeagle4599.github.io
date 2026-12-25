@@ -62,6 +62,9 @@ const TAG_ICONS = {
     FastAPI: 'fastapi',
     Streamlit: 'streamlit',
     'React Native': 'react',
+    Firebase: 'firebase',
+    AdMob: 'admob',
+    'Offline-first': 'lu-hard-drive',
     Gemini: 'googlegemini',
     Celery: 'celery',
     Kaggle: 'kaggle',
@@ -737,7 +740,12 @@ function renderCredentialButtons(credentials) {
 function renderMarkdown(src) {
     if (!src) return '';
     const codeBlocks = [];
-    const text = escapeHtml(src.replace(/```([a-zA-Z0-9_-]*)\n?([\s\S]*?)```/g, (_, _lang, code) => {
+    const diagrams = [];
+    const text = escapeHtml(src.replace(/```([a-zA-Z0-9_-]*)\n?([\s\S]*?)```/g, (_, lang, code) => {
+        if (lang === 'diagram') {
+            diagrams.push(code.trim());
+            return `\n\n@@DG${diagrams.length - 1}@@\n\n`;
+        }
         codeBlocks.push(code.replace(/\n$/, ''));
         return `\n\n@@CB${codeBlocks.length - 1}@@\n\n`;
     }));
@@ -759,6 +767,8 @@ function renderMarkdown(src) {
         if (!trimmed) return '';
         const codeMatch = trimmed.match(/^@@CB(\d+)@@$/);
         if (codeMatch) return `<pre><code>${escapeHtml(codeBlocks[+codeMatch[1]])}</code></pre>`;
+        const diagramMatch = trimmed.match(/^@@DG(\d+)@@$/);
+        if (diagramMatch) return diagrams[+diagramMatch[1]];
         if (/^### /.test(trimmed)) return `<h3>${inline(trimmed.slice(4))}</h3>`;
         if (/^## /.test(trimmed)) return `<h2>${inline(trimmed.slice(3))}</h2>`;
         if (/^# /.test(trimmed)) return `<h2>${inline(trimmed.slice(2))}</h2>`;
@@ -2463,6 +2473,25 @@ function activateMediaCarouselNearViewport(root, activate) {
     observer.observe(root);
 }
 
+function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+}
+
+// Swap themed screenshots whenever data-theme changes, including the theme toggle.
+function watchThemeImages() {
+    if (watchThemeImages.started) return;
+    watchThemeImages.started = true;
+    new MutationObserver(() => {
+        const dark = currentTheme() === 'dark';
+        document.querySelectorAll('img[data-src-dark]').forEach(image => {
+            const next = dark ? image.dataset.srcDark : image.dataset.srcLight;
+            if (image.getAttribute('src') !== next) image.setAttribute('src', next);
+            const link = image.closest('a');
+            if (link) link.href = next;
+        });
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+}
+
 function createProjectMediaLeaf(item, projectTitle, ancestry) {
     if (!item || typeof item.src !== 'string' || !item.src.trim()) return null;
     const title = resolveInheritedText('title', ...ancestry, item);
@@ -2472,7 +2501,8 @@ function createProjectMediaLeaf(item, projectTitle, ancestry) {
 
     if (item.type === 'image') {
         if (typeof item.alt !== 'string' || !item.alt.trim()) return null;
-        const src = assetUrl(item.src);
+        const srcDark = typeof item.srcDark === 'string' && item.srcDark.trim() ? assetUrl(item.srcDark) : '';
+        const src = srcDark && currentTheme() === 'dark' ? srcDark : assetUrl(item.src);
         const link = document.createElement('a');
         link.className = 'project-media-image-link';
         link.href = src;
@@ -2495,6 +2525,11 @@ function createProjectMediaLeaf(item, projectTitle, ancestry) {
             image.decoding = 'async';
             if (!isAnimatedGif(item.src)) image.loading = 'lazy';
             image.draggable = false;
+            if (srcDark) {
+                image.dataset.srcLight = assetUrl(item.src);
+                image.dataset.srcDark = srcDark;
+                watchThemeImages();
+            }
             link.appendChild(image);
         }
         figure.appendChild(link);

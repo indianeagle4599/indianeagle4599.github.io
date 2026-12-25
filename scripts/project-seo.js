@@ -11,6 +11,7 @@
         'media-search-engine': 'Semantic image search',
         pixtyle: 'Computer vision image stylizer',
         flodoro: 'Pomodoro timer and task manager',
+        cognify: 'Android puzzle app',
         'os-toolkit': 'Python filesystem toolkit',
         'lazy-resume': 'LLM resume parser',
         'ai-generated-image-classifier': 'PyTorch'
@@ -21,6 +22,7 @@
         'ask-krishna': { type: 'SoftwareApplication', applicationCategory: 'ReferenceApplication' },
         'media-search-engine': { type: 'SoftwareApplication', applicationCategory: 'MultimediaApplication' },
         pixtyle: { type: 'SoftwareApplication', applicationCategory: 'MultimediaApplication' },
+        cognify: { type: 'SoftwareApplication', applicationCategory: 'GameApplication' },
         flodoro: {
             type: 'SoftwareApplication',
             applicationCategory: 'ProductivityApplication',
