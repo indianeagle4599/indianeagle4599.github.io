@@ -25,22 +25,28 @@
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://hiteshgoyal.me/projects/ask-krishna/</loc>
-        <lastmod>2026-11-07</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
         <loc>https://hiteshgoyal.me/projects/media-search-engine/</loc>
         <lastmod>2026-11-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://hiteshgoyal.me/projects/cognify/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
         <loc>https://hiteshgoyal.me/projects/pixtyle/</loc>
         <lastmod>2026-11-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://hiteshgoyal.me/projects/ask-krishna/</loc>
+        <lastmod>2026-11-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://hiteshgoyal.me/projects/flodoro/</loc>
@@ -61,20 +67,14 @@
         <priority>0.6</priority>
     </url>
     <url>
-        <loc>https://hiteshgoyal.me/projects/fuzzy-hybrid-stock-trading/</loc>
-        <lastmod>2026-11-07</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
         <loc>https://hiteshgoyal.me/projects/ai-generated-image-classifier/</loc>
         <lastmod>2026-11-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
-        <loc>https://hiteshgoyal.me/projects/cognify/</loc>
-        <lastmod>2026-12-26</lastmod>
+        <loc>https://hiteshgoyal.me/projects/fuzzy-hybrid-stock-trading/</loc>
+        <lastmod>2026-11-07</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
