@@ -483,6 +483,17 @@ h1 {
     margin-bottom: 1.75rem;
 }
 
+/* Reserve the tagline's final height so typing it out does not push content down. */
+#introduction-title {
+    min-height: 2lh;
+}
+
+@media (max-width: 429px) {
+    #introduction-title {
+        min-height: 3lh;
+    }
+}
+
 p {
     font-size: 1rem;
     margin-bottom: 1rem;
@@ -844,6 +855,10 @@ body.nav-open {
     font-size: clamp(2rem, 3.5vw, 2.5rem);
     line-height: 1.15;
     margin-bottom: 2rem;
+}
+
+.projects-all-link {
+    margin: -1rem 0 2rem;
 }
 
 #about .section-title {
@@ -3163,6 +3178,19 @@ body.project-page main > .section .project-demo-grid--lead-gallery .project-medi
 .project-results-table .project-results-cell--best strong {
     font-weight: 700;
     color: var(--text-main);
+}
+
+/* Phones: fit every column of a results table instead of hiding some off to the side. */
+@media (max-width: 640px) {
+    .project-results-table {
+        width: 100%;
+        font-size: 0.72rem;
+    }
+
+    .project-results-table th,
+    .project-results-table td {
+        padding: 6px 3px;
+    }
 }
 
 .project-results-interpretation {

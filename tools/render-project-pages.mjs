@@ -185,9 +185,14 @@ function relatedHtml(project, projectMap) {
         .filter(Boolean);
     const topic = HUB_TOPICS.find(item => item.id === project.hubTopic);
     if (!related.length || !topic) return '';
+    // A topic with only this project has no "more" to show, so link to all projects instead.
+    const topicCount = projects.filter(item => item.hubTopic === topic.id).length;
+    const topicLink = topicCount > 1
+        ? `<a href="/projects/#${topic.id}" class="btn btn-outline btn-tiny">${escapeHtml(topic.linkLabel)}</a>`
+        : '<a href="/projects/" class="btn btn-outline btn-tiny">All projects</a>';
     const links = related
         .map(item => `                <a href="/projects/${escapeHtml(item.slug)}/" class="btn btn-outline btn-tiny">${escapeHtml(item.title)}</a>`)
-        .concat(`                <a href="/projects/#${topic.id}" class="btn btn-outline btn-tiny">${escapeHtml(topic.linkLabel)}</a>`)
+        .concat(`                ${topicLink}`)
         .join('\n');
     return `
         <section class="section project-writeup-section" aria-labelledby="related-projects-title">
@@ -568,11 +573,6 @@ ${topics}
 `;
 }
 
-// Live apps on this domain without their own sitemap in the portfolio repo.
-const EXTERNAL_APPS = [
-    { loc: 'https://hiteshgoyal.me/msi-web/', lastmod: '2026-05-20', priority: '0.6' }
-];
-
 // Sub-apps that publish their own sitemap.xml under the same host (other GitHub Pages paths).
 // Dates are each child sitemap's own last modification, not one shared portfolio date.
 const CHILD_SITEMAPS = [
@@ -610,14 +610,6 @@ function portfolioSitemap(projects) {
         <lastmod>${LASTMOD}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>${priority}</priority>
-    </url>`);
-    });
-    EXTERNAL_APPS.forEach(app => {
-        urls.push(`    <url>
-        <loc>${app.loc}</loc>
-        <lastmod>${app.lastmod}</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>${app.priority}</priority>
     </url>`);
     });
     return `<?xml version="1.0" encoding="UTF-8"?>

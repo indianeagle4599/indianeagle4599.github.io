@@ -20,7 +20,7 @@
             {
                 "title": "Applied AI Engineer (Contract)",
                 "points": [
-                    "I built a speech-recognition benchmark for Amplify Dental and converted 6 public speech datasets—AMI headset (IHM), AMI distant mic (SDM), VoxPopuli, Common Voice, VCTK, and LibriSpeech—into one input format.",
+                    "I built a speech-recognition benchmark for Amplify Dental and converted 6 public speech datasets, AMI headset (IHM), AMI distant mic (SDM), VoxPopuli, Common Voice, VCTK, and LibriSpeech, into one input format.",
                     "I put local and cloud speech-to-text systems behind one shared configuration, then compared transcript accuracy with word error rate and character error rate, and processing speed with real-time factor, which is processing time divided by audio duration.",
                     "I added a local benchmark mode that catches code errors before cloud GPUs are started, avoiding more than 1 hour of cloud-related waiting per developer each week."
                 ]
@@ -48,7 +48,7 @@
                 "title": "Machine Learning Engineer (Intern)",
                 "points": [
                     "I built a biomarker-discovery pipeline using biological measurements from laboratory-grown cell lines. Starting from a known target, such as a gene highly expressed in certain cancers, it statistically identifies other genes linked to it through shared pathways or interdependence that could act as biomarkers, without needing lab experiments first. Moving the CPU-only Python loops to vectorised GPU code cut runtime from days to hours (about 50×). I also added a proprietary augmentation method that multiplied the usable cell-line data almost exponentially.",
-                    "I built an analytics dashboard that worked across datasets, reused earlier queries, and produced repeatable charts, cutting one-off analysis from 2–3 days to minutes.",
+                    "I built an analytics dashboard that worked across datasets, reused earlier queries, and produced repeatable charts, cutting one-off analysis from 2-3 days to minutes.",
                     "I let developers submit computing-cluster jobs from VS Code instead of Jupyter, and configured AWS EC2 GPU machines to run BoltzGen protein-binder generation."
                 ]
             }
