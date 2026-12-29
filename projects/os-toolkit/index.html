@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>OS Toolkit | Python filesystem toolkit | Hitesh Goyal</title>
-    <meta name="description" content="Python filesystem toolkit for developers, data scientists and agents: storage usage, directory trees and common OS operations, benchmarked against robocopy.">
+    <title>OS Toolkit | Python disk and file copy tools | Hitesh Goyal</title>
+    <meta name="description" content="Python tools to analyse disk usage, copy folders, and compare directory trees. Includes dry runs and benchmarks against copytree and robocopy.">
     <meta name="author" content="Hitesh Goyal">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#000000">
@@ -18,15 +18,15 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Hitesh Goyal">
-    <meta property="og:title" content="OS Toolkit | Python filesystem toolkit | Hitesh Goyal">
-    <meta property="og:description" content="Python filesystem toolkit for developers, data scientists and agents: storage usage, directory trees and common OS operations, benchmarked against robocopy.">
+    <meta property="og:title" content="OS Toolkit | Python disk and file copy tools | Hitesh Goyal">
+    <meta property="og:description" content="Python tools to analyse disk usage, copy folders, and compare directory trees. Includes dry runs and benchmarks against copytree and robocopy.">
     <meta property="og:url" content="https://hiteshgoyal.me/projects/os-toolkit/">
     <meta property="og:image" content="https://hiteshgoyal.me/assets/os-toolkit-logo-blink.gif">
     <meta property="og:image:alt" content="OS Toolkit logo">
 
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="OS Toolkit | Python filesystem toolkit | Hitesh Goyal">
-    <meta name="twitter:description" content="Python filesystem toolkit for developers, data scientists and agents: storage usage, directory trees and common OS operations, benchmarked against robocopy.">
+    <meta name="twitter:title" content="OS Toolkit | Python disk and file copy tools | Hitesh Goyal">
+    <meta name="twitter:description" content="Python tools to analyse disk usage, copy folders, and compare directory trees. Includes dry runs and benchmarks against copytree and robocopy.">
     <meta name="twitter:image" content="https://hiteshgoyal.me/assets/os-toolkit-logo-blink.gif">
     <meta name="twitter:image:alt" content="OS Toolkit logo">
 
@@ -61,8 +61,8 @@
             "@type": "WebPage",
             "@id": "https://hiteshgoyal.me/projects/os-toolkit/#webpage",
             "url": "https://hiteshgoyal.me/projects/os-toolkit/",
-            "name": "OS Toolkit | Python filesystem toolkit | Hitesh Goyal",
-            "description": "Python filesystem toolkit for developers, data scientists and agents: storage usage, directory trees and common OS operations, benchmarked against robocopy.",
+            "name": "OS Toolkit | Python disk and file copy tools | Hitesh Goyal",
+            "description": "Python tools to analyse disk usage, copy folders, and compare directory trees. Includes dry runs and benchmarks against copytree and robocopy.",
             "inLanguage": "en",
             "isPartOf": {
                 "@id": "https://hiteshgoyal.me/#website"
@@ -85,7 +85,7 @@
             ],
             "@id": "https://hiteshgoyal.me/projects/os-toolkit/#work",
             "name": "OS Toolkit",
-            "description": "Python filesystem toolkit for developers, data scientists and agents: storage usage, directory trees and common OS operations, benchmarked against robocopy.",
+            "description": "Python tools to analyse disk usage, copy folders, and compare directory trees. Includes dry runs and benchmarks against copytree and robocopy.",
             "url": "https://hiteshgoyal.me/projects/os-toolkit/",
             "image": "https://hiteshgoyal.me/assets/os-toolkit-logo-blink.gif",
             "inLanguage": "en",
@@ -172,6 +172,13 @@
 <h2>How it works</h2>
 <p>The toolkit follows a simple pattern: inspect the filesystem, choose the operation, and make potentially expensive changes reviewable before they happen. Storage analysis exposes structure instead of only a total. Copy adapts its behaviour to the destination storage. Zip recommends before creating an archive, while directory comparison works from reusable profiles.</p>
 <p>Shared primitives sit underneath the individual CLIs so new tools can reuse existing filesystem logic rather than starting as isolated scripts.</p>
+<h2>Commands to start with</h2>
+<p>These run from the repository root. Nothing destructive happens by default, and every tool except directory comparison uses only Python's standard library.</p>
+<pre><code>python analyze_pro.py usage -p ./photos
+python file_transfer_pro.py --source ./src --dest ./dst --dry-run
+python smart_zip_pro.py --root ./photos
+python analyze_pro.py compare --old ./dir-a --new ./dir-b</code></pre>
+<p>The zip command only recommends folders until you add <code>--execute</code>. The copy command also refuses a destination inside the source folder.</p>
 <h2>Real output</h2>
 <p>A usage scan makes the storage picture concrete:</p>
 <pre><code>Analyzing: ./photos

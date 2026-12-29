@@ -182,6 +182,9 @@
 <p>The backbone was fine-tuned for Chevron (CVX) while the fuzzy logic was retained, as a check beyond Exxon. Directional performance there did not beat the LSTM baseline (hybrid <strong>53.55%</strong> vs LSTM <strong>56.13%</strong>). Transfer is supporting context, not the headline.</p>
 <h2>What the experiments suggested</h2>
 <p>Ablations suggested the fuzzy trading head relied meaningfully on engineered market signals rather than simply mirroring day-ahead prediction quality.</p>
+<h2>Setup and limits</h2>
+<p>The data covers January 2020 to November 2024, split in time order into 70% training, 15% validation and 15% test. Each fuzzy head learned its rules through a genetic algorithm, with a target of 20 rules, and when the heads did not reach a majority the system held its position.</p>
+<p>The setup has clear limits. It trades one stock at a time and was not benchmarked against the S&amp;P 500, so we did not conclude that it can reliably beat the market. A next step would be to predict short, medium and longer term price movement and to choose among several stocks.</p>
 <h2>Technical implementation</h2>
 <p>Python and PyTorch for the sequence model; a custom genetically trained fuzzy inference system (GenFIS) for the trading head; Yahoo Finance market data; chronological train / validation / test split.</p>
 <h2>Team attribution</h2>

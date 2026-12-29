@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>AudioBench | ASR evaluation workbench | Hitesh Goyal</title>
-    <meta name="description" content="AudioBench compares ASR models across noise, accents, microphones and distant speech while reusing hand-checked transcripts and test setups.">
+    <title>AudioBench | Speech-to-text model benchmark | Hitesh Goyal</title>
+    <meta name="description" content="AudioBench is a speech-to-text benchmark I built to compare ASR models on noise, accents and distant mics, reusing hand-checked transcripts and test setups.">
     <meta name="author" content="Hitesh Goyal">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#000000">
@@ -18,8 +18,8 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Hitesh Goyal">
-    <meta property="og:title" content="AudioBench | ASR evaluation workbench | Hitesh Goyal">
-    <meta property="og:description" content="AudioBench compares ASR models across noise, accents, microphones and distant speech while reusing hand-checked transcripts and test setups.">
+    <meta property="og:title" content="AudioBench | Speech-to-text model benchmark | Hitesh Goyal">
+    <meta property="og:description" content="AudioBench is a speech-to-text benchmark I built to compare ASR models on noise, accents and distant mics, reusing hand-checked transcripts and test setups.">
     <meta property="og:url" content="https://hiteshgoyal.me/projects/audiobench/">
     <meta property="og:image" content="https://hiteshgoyal.me/assets/projects/audiobench/30-results-leaderboard-share.png">
     <meta property="og:image:width" content="1200">
@@ -27,8 +27,8 @@
     <meta property="og:image:alt" content="AudioBench leaderboard comparing ASR models across benchmark conditions">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AudioBench | ASR evaluation workbench | Hitesh Goyal">
-    <meta name="twitter:description" content="AudioBench compares ASR models across noise, accents, microphones and distant speech while reusing hand-checked transcripts and test setups.">
+    <meta name="twitter:title" content="AudioBench | Speech-to-text model benchmark | Hitesh Goyal">
+    <meta name="twitter:description" content="AudioBench is a speech-to-text benchmark I built to compare ASR models on noise, accents and distant mics, reusing hand-checked transcripts and test setups.">
     <meta name="twitter:image" content="https://hiteshgoyal.me/assets/projects/audiobench/30-results-leaderboard-share.png">
     <meta name="twitter:image:alt" content="AudioBench leaderboard comparing ASR models across benchmark conditions">
 
@@ -63,8 +63,8 @@
             "@type": "WebPage",
             "@id": "https://hiteshgoyal.me/projects/audiobench/#webpage",
             "url": "https://hiteshgoyal.me/projects/audiobench/",
-            "name": "AudioBench | ASR evaluation workbench | Hitesh Goyal",
-            "description": "AudioBench compares ASR models across noise, accents, microphones and distant speech while reusing hand-checked transcripts and test setups.",
+            "name": "AudioBench | Speech-to-text model benchmark | Hitesh Goyal",
+            "description": "AudioBench is a speech-to-text benchmark I built to compare ASR models on noise, accents and distant mics, reusing hand-checked transcripts and test setups.",
             "inLanguage": "en",
             "isPartOf": {
                 "@id": "https://hiteshgoyal.me/#website"
@@ -84,7 +84,7 @@
             "@type": "SoftwareApplication",
             "@id": "https://hiteshgoyal.me/projects/audiobench/#work",
             "name": "AudioBench",
-            "description": "AudioBench compares ASR models across noise, accents, microphones and distant speech while reusing hand-checked transcripts and test setups.",
+            "description": "AudioBench is a speech-to-text benchmark I built to compare ASR models on noise, accents and distant mics, reusing hand-checked transcripts and test setups.",
             "url": "https://hiteshgoyal.me/projects/audiobench/",
             "image": "https://hiteshgoyal.me/assets/projects/audiobench/30-results-leaderboard-share.png",
             "inLanguage": "en",
@@ -168,6 +168,8 @@
 <p>AudioBench is the evaluation and annotation workbench I built for Amplify Dental's transcription work. On a small team, every hour spent repeating transcription, labelling, or benchmark setup is an hour not spent on the product. I built each part to be reused.</p>
 <p>Distant speech, room noise, accents, and microphones can change which model performs best. AudioBench keeps hand-checked reference audio, named preprocessing pipelines, and local or cloud speech-to-text systems in one results view so the team can compare them without repeating setup.</p>
 <p>Models are sorted so the strongest overall result appears first. Heatmaps and a complete results table show interactions between models, datasets, and audio treatments that one average score would hide.</p>
+<h2>What I compared and what it saved</h2>
+<p>I converted the 6 public speech datasets into one input format, then compared each model's accuracy with word error rate and character error rate, and its speed with real-time factor. The local mode catches code errors before any cloud GPU starts, which avoided more than an hour of cloud-related waiting per developer each week. One run in the recordings covered seven speech-to-text systems, 6 datasets and four audio treatments, and ran for about six hours before it was stopped.</p>
 <h2>Solve it once, then reuse it</h2>
 <p>I built the annotation interface around the audio instead of keeping transcripts in a separate spreadsheet. It shows the waveform, compares original and cleaned audio, changes playback speed, and saves the hand-written reference transcript. The sample library keeps the same reference audio and transcripts with condition tags and completion status. The live test runs one ready speech-to-text system on a hand-checked sample before the team starts a full benchmark.</p>
 <p>Each audio-preprocessing workflow is saved by name instead of applied as a one-off file edit. Experiments start from a reusable preset and a preview of the planned model, dataset, and preprocessing combinations. A local Whisper Small server catches setup mistakes before cloud resources are used; cloud GPUs run the same work when an experiment contains many combinations.</p></div>

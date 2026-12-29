@@ -9,7 +9,7 @@ const ProjectSeo = require('../scripts/project-seo.js');
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const shellPath = join(root, 'projects', 'index.html');
 const homePath = join(root, 'index.html');
-const LASTMOD = '2026-11-07';
+const LASTMOD = '2026-12-29';
 const LLMS_ALT = `    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable site summary">
 `;
 const HUB_TITLE = 'AI, speech and computer vision projects | Hitesh Goyal';
@@ -575,11 +575,10 @@ const EXTERNAL_APPS = [
 
 // Sub-apps that publish their own sitemap.xml under the same host (other GitHub Pages paths).
 // Dates are each child sitemap's own last modification, not one shared portfolio date.
-// Flodoro's sitemap was updated on 2026-11-09. Ask Krishna's published lastmod is 2026-11-07.
 const CHILD_SITEMAPS = [
-    { loc: 'https://hiteshgoyal.me/sitemap-portfolio.xml', lastmod: '2026-11-07' },
-    { loc: 'https://hiteshgoyal.me/ask-krishna/sitemap.xml', lastmod: '2026-11-07' },
-    { loc: 'https://hiteshgoyal.me/flodoro/sitemap.xml', lastmod: '2026-11-09' },
+    { loc: 'https://hiteshgoyal.me/sitemap-portfolio.xml', lastmod: LASTMOD },
+    { loc: 'https://hiteshgoyal.me/ask-krishna/sitemap.xml', lastmod: '2026-12-29' },
+    { loc: 'https://hiteshgoyal.me/flodoro/sitemap.xml', lastmod: '2026-12-29' },
     { loc: 'https://hiteshgoyal.me/cognify/sitemap.xml', lastmod: '2026-12-26' }
 ];
 

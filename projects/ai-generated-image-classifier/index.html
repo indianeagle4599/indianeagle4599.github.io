@@ -166,6 +166,8 @@
 <p>I can swap PyTorch image-model architectures and optionally add frequency-domain features using FFT or DCT. Dataset preparation and augmentation live in the same repository.</p>
 <h2>Result</h2>
 <p>The best recorded run used Swin V2 Tiny and reached 87.9% validation accuracy. This is validation accuracy, not a Kaggle leaderboard score.</p>
+<h2>What each run records</h2>
+<p>The 25-epoch Swin V2 Tiny run shown on this page tracks loss, accuracy and F1 on both the training and validation splits. Its confusion matrices come from the checkpoint I selected, and I used both plots to decide what to change next. The feature engineering and data analysis specific to the Kaggle competition live in the repository's <code>experiments</code> folder.</p>
 <h2>Across systems</h2>
 <p>The same workflow can run independently on different machines. Each machine writes the same run-folder structure, so results remain comparable without a central scheduler or distributed training.</p></div>
         </section>

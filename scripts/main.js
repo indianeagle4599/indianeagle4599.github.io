@@ -978,6 +978,7 @@ function normalizeProject(project) {
         logoTone: project.logoTone || '',
         featured: Boolean(project.featured),
         summary: project.summary || '',
+        seoDescription: project.seoDescription || '',
         highlights: project.highlights || [],
         tags: project.tags || [],
         displayTags: Array.isArray(project.displayTags) ? project.displayTags : [],
@@ -1503,6 +1504,7 @@ async function loadProfile() {
         if (summaryEl) summaryEl.textContent = profile.summary || '';
         setExternalHref('about-github', profile.socials && profile.socials.github);
         setExternalHref('about-linkedin', profile.socials && profile.socials.linkedin);
+        setExternalHref('about-substack', profile.socials && profile.socials.substack);
         renderIntroductionTitle(profile.title || '');
         hydrateAboutSection(profile);
     } catch (error) {
