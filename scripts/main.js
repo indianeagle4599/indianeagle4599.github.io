@@ -618,7 +618,7 @@ function getPeriodMeta(startStr, endStr) {
     const startFmt = formatMonthYear(startStr);
     const endFmt = formatMonthYear(endStr);
     const endStatus = getTimelineStatus(endStr);
-    const text = startFmt === endFmt && !endStatus ? startFmt : `${startFmt} — ${endFmt}`;
+    const text = startFmt === endFmt && !endStatus ? startFmt : `${startFmt} - ${endFmt}`;
     return {
         text,
         className: endStatus ? endStatus.className : ''
