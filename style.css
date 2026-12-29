@@ -2392,6 +2392,10 @@ body.contact-modal-open {
     flex-shrink: 0;
 }
 
+img[src*="cognify-logo.png"] {
+    border-radius: 22%;
+}
+
 .project-card-title {
     font-size: clamp(1.4rem, 2.4vw, 1.65rem);
     line-height: 1.2;

@@ -180,6 +180,10 @@
 <h3>Combo</h3>
 <p><code>cartoon_combo</code> composes optional Fourier-derived detail maps as an auxiliary extractor (not a destructive first pass), K-means colour flattening, Edge Pop lines, then colour-pop or contrast finishing. On video, the edge mask can be EMA-smoothed across frames.</p>
 <p>One transform is selected per run. Defaults live in <code>pixtyle_config.py</code>; CLI flags override them.</p>
+<h2>Choosing a style</h2>
+<p>I recommend <code>kmeans_cluster</code> as the starting point for natural photos and video. It gives a clean cartoon look without drawing outlines first. <code>fourier_animate</code> suits images with rich gradients and detail when flat poster colours are not the goal, and <code>cartoon_combo</code> is the heavier one-step option for when you want the full stylised effect.</p>
+<p>To try it, run one command with an image, a folder or a video, and add <code>--transform</code> to switch styles:</p>
+<pre><code>python pixtyle.py photo.jpg --transform enhanced_cluster</code></pre>
 <h2>Video stability</h2>
 <p>Clustering each video frame independently can make palettes flicker from frame to frame. Pixtyle carries cluster centroids across neighbouring frames (temporal centroid smoothing) so colours stay more stable on a continuous shot. Scene changes are detected by comparing per-channel histograms with an L1 distance and hysteresis (<code>SceneChangeDetector</code>, method <code>hist</code>). A detected cut calls <code>reset_state</code>, so the previous shot’s palette is not blended into the next.</p></div>
         </section>

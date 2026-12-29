@@ -6,13 +6,13 @@
     const ORIGIN = 'https://hiteshgoyal.me';
 
     const DESCRIPTORS = {
-        audiobench: 'ASR evaluation workbench',
+        audiobench: 'Speech-to-text model benchmark',
         'ask-krishna': 'Bhagavad Gita reflection app',
         'media-search-engine': 'Semantic image search',
         pixtyle: 'Computer vision image stylizer',
         flodoro: 'Pomodoro timer and task manager',
         cognify: 'Android puzzle app',
-        'os-toolkit': 'Python filesystem toolkit',
+        'os-toolkit': 'Python disk and file copy tools',
         'lazy-resume': 'LLM resume parser',
         'ai-generated-image-classifier': 'PyTorch'
     };
@@ -26,7 +26,7 @@
         flodoro: {
             type: 'SoftwareApplication',
             applicationCategory: 'ProductivityApplication',
-            alternateName: ['Flodoro Pomodoro', 'Flodoro Timer', 'Flomodoro', 'Flowmodoro', 'Floro', 'Florodo']
+            alternateName: ['Flodoro Pomodoro', 'Flodoro Timer', 'Flomodoro', 'Floro', 'Florodo']
         },
         'os-toolkit': { type: 'SoftwareApplication', applicationCategory: 'DeveloperApplication' },
         'lazy-resume': { type: 'SoftwareApplication', applicationCategory: 'BusinessApplication' },

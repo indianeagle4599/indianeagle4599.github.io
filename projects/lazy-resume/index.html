@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>LazyResume | LLM resume parser | Hitesh Goyal</title>
-    <meta name="description" content="Turn an existing resume PDF into a structured profile with an LLM pipeline, then regenerate a clean, consistently formatted resume.">
+    <meta name="description" content="LazyResume (Lazy Resume) is a Python and LLM pipeline that turns a resume PDF into a structured profile you can edit, then builds a cleanly formatted resume.">
     <meta name="author" content="Hitesh Goyal">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#000000">
@@ -19,14 +19,14 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Hitesh Goyal">
     <meta property="og:title" content="LazyResume | LLM resume parser | Hitesh Goyal">
-    <meta property="og:description" content="Turn an existing resume PDF into a structured profile with an LLM pipeline, then regenerate a clean, consistently formatted resume.">
+    <meta property="og:description" content="LazyResume (Lazy Resume) is a Python and LLM pipeline that turns a resume PDF into a structured profile you can edit, then builds a cleanly formatted resume.">
     <meta property="og:url" content="https://hiteshgoyal.me/projects/lazy-resume/">
     <meta property="og:image" content="https://hiteshgoyal.me/assets/hg-logo-4k.png">
     <meta property="og:image:alt" content="Hitesh Goyal">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="LazyResume | LLM resume parser | Hitesh Goyal">
-    <meta name="twitter:description" content="Turn an existing resume PDF into a structured profile with an LLM pipeline, then regenerate a clean, consistently formatted resume.">
+    <meta name="twitter:description" content="LazyResume (Lazy Resume) is a Python and LLM pipeline that turns a resume PDF into a structured profile you can edit, then builds a cleanly formatted resume.">
     <meta name="twitter:image" content="https://hiteshgoyal.me/assets/hg-logo-4k.png">
     <meta name="twitter:image:alt" content="Hitesh Goyal">
 
@@ -62,7 +62,7 @@
             "@id": "https://hiteshgoyal.me/projects/lazy-resume/#webpage",
             "url": "https://hiteshgoyal.me/projects/lazy-resume/",
             "name": "LazyResume | LLM resume parser | Hitesh Goyal",
-            "description": "Turn an existing resume PDF into a structured profile with an LLM pipeline, then regenerate a clean, consistently formatted resume.",
+            "description": "LazyResume (Lazy Resume) is a Python and LLM pipeline that turns a resume PDF into a structured profile you can edit, then builds a cleanly formatted resume.",
             "inLanguage": "en",
             "isPartOf": {
                 "@id": "https://hiteshgoyal.me/#website"
@@ -82,7 +82,7 @@
             "@type": "SoftwareApplication",
             "@id": "https://hiteshgoyal.me/projects/lazy-resume/#work",
             "name": "LazyResume",
-            "description": "Turn an existing resume PDF into a structured profile with an LLM pipeline, then regenerate a clean, consistently formatted resume.",
+            "description": "LazyResume (Lazy Resume) is a Python and LLM pipeline that turns a resume PDF into a structured profile you can edit, then builds a cleanly formatted resume.",
             "url": "https://hiteshgoyal.me/projects/lazy-resume/",
             "image": "https://hiteshgoyal.me/assets/hg-logo-4k.png",
             "inLanguage": "en",
@@ -157,6 +157,8 @@
         <section id="project-writeup-section" class="section project-writeup-section">
             <div id="project-writeup" class="project-writeup"><h2>What it is</h2>
 <p>LazyResume turns an existing resume PDF into a structured profile that can be reviewed, corrected, and regenerated into a consistently formatted resume. By separating the resume’s underlying information from its original layout, the same structured data can be reused to produce clean Markdown and PDF output without rebuilding the resume from scratch.</p>
+<h2>Who it is for</h2>
+<p>I built LazyResume for people who already have a resume as a PDF and want a cleaner version of it. The profile in between is the useful part: information from resumes with different layouts ends up in one shared structure that can be checked and reused.</p>
 <h2>From PDF to structured profile</h2>
 <p>The pipeline extracts text from a resume PDF, then uses an LLM to fill a <strong>canonical JSON schema</strong>—personal details, education, experience, and related fields. Source layout is treated as input to extract from, not as the final data model. Resume content becomes structured data before anything is regenerated.</p>
 <h2>Making inconsistent documents usable</h2>
